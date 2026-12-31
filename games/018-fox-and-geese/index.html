@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fox and Geese — Brain Games Arcade</title>
+    <link rel="icon" type="image/svg+xml" href="../../shared/icons/favicon.svg" />
+    <link rel="stylesheet" href="../../shared/css/tokens.css" />
+    <link rel="stylesheet" href="../../shared/css/base.css" />
+    <link rel="stylesheet" href="../../shared/css/components.css" />
+    <link rel="stylesheet" href="./game.css" />
+  </head>
+  <body>
+    <a class="skip-link" id="skip-link" href="#main-content">Skip to main content</a>
+    <header id="site-header"></header>
+
+    <main id="main-content" class="container game-shell">
+      <div class="game-shell__header">
+        <div>
+          <h1 class="game-shell__title" id="game-title">Fox and Geese</h1>
+          <p class="game-shell__subtitle" id="game-subtitle"></p>
+        </div>
+        <div class="game-shell__actions">
+          <button type="button" id="restart-btn" class="btn btn--primary">Restart</button>
+          <button type="button" id="reset-score-btn" class="btn">Reset scores</button>
+        </div>
+      </div>
+
+      <details class="game-panel game-rules">
+        <summary id="rules-summary">How to play</summary>
+        <p class="game-rules__body" id="rules-body"></p>
+      </details>
+
+      <section class="game-panel">
+        <div class="game-toolbar">
+          <div class="field-group">
+            <label for="mode-select" id="mode-label">Mode</label>
+            <select id="mode-select" class="select-control"></select>
+          </div>
+          <div class="field-group" id="side-group">
+            <label for="side-select" id="side-label">Play as</label>
+            <select id="side-select" class="select-control"></select>
+          </div>
+          <div class="field-group" id="difficulty-group">
+            <label for="difficulty-select" id="difficulty-label">Difficulty</label>
+            <select id="difficulty-select" class="select-control"></select>
+          </div>
+        </div>
+
+        <div
+          id="game-status"
+          class="game-status"
+          role="status"
+          aria-live="polite"
+        ></div>
+
+        <div class="fg-layout">
+          <div class="fg-hud">
+            <div class="fg-pill">
+              <span class="fg-pill__dot fg-pill__dot--G" aria-hidden="true"></span>
+              <span id="geese-left-label">Geese left</span>:
+              <span id="geese-left-val">13</span>
+            </div>
+            <div class="fg-pill">
+              <span class="fg-pill__dot fg-pill__dot--F" aria-hidden="true"></span>
+              <span id="fox-moves-label">Fox moves</span>:
+              <span id="fox-moves-val">5</span>
+            </div>
+            <button type="button" id="end-turn-btn" class="btn btn--primary" hidden>End Turn</button>
+          </div>
+
+          <div id="fg-board-wrap" class="fg-board-wrap ltr-board" role="group" aria-label="Fox and Geese 33-point cross board">
+            <div class="fg-stage">
+              <svg id="fg-svg" class="fg-svg" aria-hidden="true"></svg>
+              <div id="fg-nodes" class="fg-nodes"></div>
+            </div>
+          </div>
+
+          <div class="fg-scoreboard" aria-label="Scoreboard">
+            <div class="fg-score-card">
+              <span class="fg-score-card__label" id="score-g-label">Geese Wins</span>
+              <span class="fg-score-card__value" id="score-g-val">0</span>
+            </div>
+            <div class="fg-score-card">
+              <span class="fg-score-card__label" id="score-draw-label">Draws</span>
+              <span class="fg-score-card__value" id="score-draw-val">0</span>
+            </div>
+            <div class="fg-score-card">
+              <span class="fg-score-card__label" id="score-f-label">Fox Wins</span>
+              <span class="fg-score-card__value" id="score-f-val">0</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script type="module">
+      import { initFoxAndGeese } from './game.js';
+      initFoxAndGeese();
+    </script>
+  </body>
+</html>

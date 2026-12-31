@@ -287,5 +287,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["local-two-player", "computer"]
+  },
+  {
+    "id": "018",
+    "slug": "fox-and-geese",
+    "title": {
+      "en": "Fox and Geese",
+      "he": "שועל ואווזים"
+    },
+    "description": {
+      "en": "Asymmetric hunt on a 33-point cross board: 13 geese advance to trap the fox while the fox leaps over geese to shrink the flock.",
+      "he": "משחק ציד א-סימטרי על לוח צלב בעל 33 צמתים: 13 אווזים מתקדמים כדי ללכוד את השועל, בעוד השועל מדלג מעל אווזים כדי לדלל את הלהקה."
+    },
+    "category": "Board strategy",
+    "path": "games/018-fox-and-geese/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["local-two-player", "computer"]
   }
 ]
