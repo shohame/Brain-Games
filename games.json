@@ -185,5 +185,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["local-two-player", "computer"]
+  },
+  {
+    "id": "012",
+    "slug": "dots-and-boxes",
+    "title": {
+      "en": "Dots and Boxes",
+      "he": "קווים וריבועים"
+    },
+    "description": {
+      "en": "Draw one edge per turn; complete a box to score and earn an extra turn. Most boxes wins.",
+      "he": "מתחו קו אחד בכל תור; סגירת ריבוע מזכה בנקודה ובתור נוסף. בעל מירב הריבועים מנצח."
+    },
+    "category": "Board strategy",
+    "path": "games/012-dots-and-boxes/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["local-two-player", "computer"]
   }
 ]

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dots and Boxes — Brain Games Arcade</title>
+    <link rel="icon" type="image/svg+xml" href="../../shared/icons/favicon.svg" />
+    <link rel="stylesheet" href="../../shared/css/tokens.css" />
+    <link rel="stylesheet" href="../../shared/css/base.css" />
+    <link rel="stylesheet" href="../../shared/css/components.css" />
+    <link rel="stylesheet" href="./game.css" />
+  </head>
+  <body>
+    <a class="skip-link" id="skip-link" href="#main-content">Skip to main content</a>
+    <header id="site-header"></header>
+
+    <main id="main-content" class="container game-shell">
+      <div class="game-shell__header">
+        <div>
+          <h1 class="game-shell__title" id="game-title">Dots and Boxes</h1>
+          <p class="game-shell__subtitle" id="game-subtitle"></p>
+        </div>
+        <div class="game-shell__actions">
+          <button type="button" id="restart-btn" class="btn btn--primary">Restart</button>
+          <button type="button" id="reset-score-btn" class="btn">Reset scores</button>
+        </div>
+      </div>
+
+      <details class="game-panel game-rules">
+        <summary id="rules-summary">How to play</summary>
+        <p class="game-rules__body" id="rules-body"></p>
+      </details>
+
+      <section class="game-panel">
+        <div class="game-toolbar">
+          <div class="field-group">
+            <label for="size-select" id="size-label">Grid size</label>
+            <select id="size-select" class="select-control"></select>
+          </div>
+          <div class="field-group">
+            <label for="mode-select" id="mode-label">Mode</label>
+            <select id="mode-select" class="select-control"></select>
+          </div>
+          <div class="field-group" id="difficulty-group">
+            <label for="difficulty-select" id="difficulty-label">Difficulty</label>
+            <select id="difficulty-select" class="select-control"></select>
+          </div>
+        </div>
+
+        <div
+          id="game-status"
+          class="game-status"
+          role="status"
+          aria-live="polite"
+        ></div>
+
+        <div class="dab-layout">
+          <div class="dab-live-scores" aria-live="polite">
+            <span id="boxes-a">Boxes A: 0</span>
+            <span id="boxes-b">Boxes B: 0</span>
+          </div>
+
+          <div
+            id="dab-board"
+            class="dab-board ltr-board"
+            role="group"
+            aria-label="Dots and Boxes grid"
+          ></div>
+
+          <div class="dab-scoreboard" aria-label="Scoreboard">
+            <div class="dab-score-card">
+              <span class="dab-score-card__label" id="score-a-label">A Match Wins</span>
+              <span class="dab-score-card__value" id="score-a-val">0</span>
+            </div>
+            <div class="dab-score-card">
+              <span class="dab-score-card__label" id="score-draw-label">Draws</span>
+              <span class="dab-score-card__value" id="score-draw-val">0</span>
+            </div>
+            <div class="dab-score-card">
+              <span class="dab-score-card__label" id="score-b-label">B Match Wins</span>
+              <span class="dab-score-card__value" id="score-b-val">0</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script type="module">
+      import { initDotsAndBoxes } from './game.js';
+      initDotsAndBoxes();
+    </script>
+  </body>
+</html>
