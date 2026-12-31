@@ -49,5 +49,22 @@
     "status": "complete",
     "difficulty": [],
     "modes": ["solo"]
+  },
+  {
+    "id": "004",
+    "slug": "river-crossing",
+    "title": {
+      "en": "Wolf, Sheep, and Carrot",
+      "he": "זאב, כבשה וגזר"
+    },
+    "description": {
+      "en": "Ferry the wolf, sheep, and carrot across the river one at a time without leaving a dangerous pair unsupervised.",
+      "he": "העבירו את הזאב, הכבשה והגזר מעבר לנהר אחד בכל פעם מבלי להשאיר זוג מסוכן ללא השגחה."
+    },
+    "category": "Board strategy",
+    "path": "games/004-river-crossing/index.html",
+    "status": "complete",
+    "difficulty": [],
+    "modes": ["solo"]
   }
 ]

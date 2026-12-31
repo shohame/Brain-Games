@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wolf, Sheep, and Carrot — Brain Games Arcade</title>
+    <link rel="icon" type="image/svg+xml" href="../../shared/icons/favicon.svg" />
+    <link rel="stylesheet" href="../../shared/css/tokens.css" />
+    <link rel="stylesheet" href="../../shared/css/base.css" />
+    <link rel="stylesheet" href="../../shared/css/components.css" />
+    <link rel="stylesheet" href="./game.css" />
+  </head>
+  <body>
+    <a class="skip-link" id="skip-link" href="#main-content">Skip to main content</a>
+    <header id="site-header"></header>
+
+    <main id="main-content" class="container game-shell">
+      <div class="game-shell__header">
+        <div>
+          <h1 class="game-shell__title" id="game-title">Wolf, Sheep, and Carrot</h1>
+          <p class="game-shell__subtitle" id="game-subtitle"></p>
+        </div>
+        <div class="game-shell__actions">
+          <button type="button" id="undo-btn" class="btn">Undo</button>
+          <button type="button" id="hint-btn" class="btn">Hint</button>
+          <button type="button" id="restart-btn" class="btn btn--primary">Restart</button>
+        </div>
+      </div>
+
+      <details class="game-panel game-rules">
+        <summary id="rules-summary">How to play</summary>
+        <p class="game-rules__body" id="rules-body"></p>
+      </details>
+
+      <section class="game-panel">
+        <div class="rc-stats" aria-label="Puzzle statistics">
+          <div class="rc-stat">
+            <span class="rc-stat__label" id="trips-label">Trips</span>
+            <span class="rc-stat__value" id="trips-val">0</span>
+          </div>
+          <div class="rc-stat">
+            <span class="rc-stat__label" id="opt-label">Optimal</span>
+            <span class="rc-stat__value" id="opt-val">7</span>
+          </div>
+          <div class="rc-stat">
+            <span class="rc-stat__label" id="best-label">Best</span>
+            <span class="rc-stat__value" id="best-val">—</span>
+          </div>
+        </div>
+
+        <div
+          id="game-status"
+          class="game-status"
+          role="status"
+          aria-live="polite"
+        ></div>
+
+        <div class="rc-scene ltr-board" id="rc-scene" aria-label="River crossing stage">
+          <section class="rc-bank" id="left-bank" aria-labelledby="left-bank-title">
+            <h2 class="rc-bank__title" id="left-bank-title">Start Bank</h2>
+            <div class="rc-bank__items" id="left-bank-items"></div>
+          </section>
+
+          <section class="rc-river" aria-labelledby="river-title">
+            <h2 class="rc-river__title" id="river-title">River</h2>
+            <div class="rc-boat-zone rc-boat-zone--left" id="boat-zone" data-farmer-bank="left">
+              <div class="rc-boat" id="rc-boat">
+                <div class="rc-boat__slots" id="boat-slots"></div>
+              </div>
+            </div>
+            <button type="button" id="row-btn" class="btn btn--primary rc-row-btn">
+              Row to Goal Bank →
+            </button>
+          </section>
+
+          <section class="rc-bank" id="right-bank" aria-labelledby="right-bank-title">
+            <h2 class="rc-bank__title" id="right-bank-title">Goal Bank</h2>
+            <div class="rc-bank__items" id="right-bank-items"></div>
+          </section>
+        </div>
+
+        <section class="rc-log" aria-labelledby="log-title">
+          <h2 class="rc-log__title" id="log-title">Crossing log</h2>
+          <ol class="rc-log__list" id="log-list"></ol>
+        </section>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script type="module">
+      import { initRiverCrossing } from './game.js';
+      initRiverCrossing();
+    </script>
+  </body>
+</html>
