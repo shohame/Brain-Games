@@ -100,5 +100,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["local-two-player", "computer"]
+  },
+  {
+    "id": "007",
+    "slug": "reversi",
+    "title": {
+      "en": "Reversi",
+      "he": "רברסי"
+    },
+    "description": {
+      "en": "Flank opposing discs in straight lines to flip them to your color; majority wins when no moves remain.",
+      "he": "הקיפו דיסקיות של היריב בקווים ישרים כדי להפוך אותן לצבעכם; הרוב מנצח כשאין עוד מהלכים."
+    },
+    "category": "Board strategy",
+    "path": "games/007-reversi/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["local-two-player", "computer"]
   }
 ]
