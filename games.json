@@ -304,5 +304,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["local-two-player", "computer"]
+  },
+  {
+    "id": "019",
+    "slug": "hare-and-hounds",
+    "title": {
+      "en": "Hare and Hounds",
+      "he": "ארנב וכלבי ציד"
+    },
+    "description": {
+      "en": "Three hounds advance across an 11-node board to corner the hare, while the hare tries to slip past them or force 10 non-advancing turns.",
+      "he": "שלושה כלבי ציד מתקדמים על לוח בן 11 צמתים כדי ללכוד את הארנב, בעוד הארנב מנסה לחמוק מאחוריהם או לגרור 10 מהלכי סרק."
+    },
+    "category": "Board strategy",
+    "path": "games/019-hare-and-hounds/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["local-two-player", "computer"]
   }
 ]

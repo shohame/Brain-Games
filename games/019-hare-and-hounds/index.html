@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hare and Hounds — Brain Games Arcade</title>
+    <link rel="icon" type="image/svg+xml" href="../../shared/icons/favicon.svg" />
+    <link rel="stylesheet" href="../../shared/css/tokens.css" />
+    <link rel="stylesheet" href="../../shared/css/base.css" />
+    <link rel="stylesheet" href="../../shared/css/components.css" />
+    <link rel="stylesheet" href="./game.css" />
+  </head>
+  <body>
+    <a class="skip-link" id="skip-link" href="#main-content">Skip to main content</a>
+    <header id="site-header"></header>
+
+    <main id="main-content" class="container game-shell">
+      <div class="game-shell__header">
+        <div>
+          <h1 class="game-shell__title" id="game-title">Hare and Hounds</h1>
+          <p class="game-shell__subtitle" id="game-subtitle"></p>
+        </div>
+        <div class="game-shell__actions">
+          <button type="button" id="restart-btn" class="btn btn--primary">Restart</button>
+          <button type="button" id="reset-score-btn" class="btn">Reset scores</button>
+        </div>
+      </div>
+
+      <details class="game-panel game-rules">
+        <summary id="rules-summary">How to play</summary>
+        <p class="game-rules__body" id="rules-body"></p>
+      </details>
+
+      <section class="game-panel">
+        <div class="game-toolbar">
+          <div class="field-group">
+            <label for="mode-select" id="mode-label">Mode</label>
+            <select id="mode-select" class="select-control"></select>
+          </div>
+          <div class="field-group" id="side-group">
+            <label for="side-select" id="side-label">Play as</label>
+            <select id="side-select" class="select-control"></select>
+          </div>
+          <div class="field-group" id="difficulty-group">
+            <label for="difficulty-select" id="difficulty-label">Difficulty</label>
+            <select id="difficulty-select" class="select-control"></select>
+          </div>
+        </div>
+
+        <div
+          id="game-status"
+          class="game-status"
+          role="status"
+          aria-live="polite"
+        ></div>
+
+        <div class="hh-layout">
+          <div class="hh-hud">
+            <div class="hh-pill">
+              <span id="stall-label">Hound vertical stall</span>:
+              <span id="stall-val">0 / 10</span>
+            </div>
+          </div>
+
+          <div id="hh-board-wrap" class="hh-board-wrap ltr-board" role="group" aria-label="Hare and Hounds 11-node board">
+            <div class="hh-stage">
+              <svg id="hh-svg" class="hh-svg" aria-hidden="true"></svg>
+              <div id="hh-nodes" class="hh-nodes"></div>
+            </div>
+          </div>
+
+          <div class="hh-scoreboard" aria-label="Scoreboard">
+            <div class="hh-score-card">
+              <span class="hh-score-card__label" id="score-d-label">Hounds Wins</span>
+              <span class="hh-score-card__value" id="score-d-val">0</span>
+            </div>
+            <div class="hh-score-card">
+              <span class="hh-score-card__label" id="score-h-label">Hare Wins</span>
+              <span class="hh-score-card__value" id="score-h-val">0</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script type="module">
+      import { initHareAndHounds } from './game.js';
+      initHareAndHounds();
+    </script>
+  </body>
+</html>
