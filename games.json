@@ -117,5 +117,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["local-two-player", "computer"]
+  },
+  {
+    "id": "008",
+    "slug": "gomoku",
+    "title": {
+      "en": "Gomoku",
+      "he": "חמש בשורה (גומוקו)"
+    },
+    "description": {
+      "en": "Alternate placing stones on a 15x15 grid; first to form an unbroken line of five wins.",
+      "he": "הניחו אבנים לסירוגין על לוח 15x15; הראשון שיוצר רצף של חמש אבנים מנצח."
+    },
+    "category": "Board strategy",
+    "path": "games/008-gomoku/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["local-two-player", "computer"]
   }
 ]
