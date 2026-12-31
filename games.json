@@ -219,5 +219,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["local-two-player", "computer"]
+  },
+  {
+    "id": "014",
+    "slug": "oware",
+    "title": {
+      "en": "Oware",
+      "he": "אווארה (Oware)"
+    },
+    "description": {
+      "en": "Sow seeds counter-clockwise under traditional Oware Abapa rules, capturing 2s and 3s while respecting starvation rules.",
+      "he": "זרעו זרעים נגד כיוון השעון לפי חוקי אווארה (Abapa), לכדו 2 ו-3 זרעים ושמרו על חוקי ההזנה."
+    },
+    "category": "Board strategy",
+    "path": "games/014-oware/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["local-two-player", "computer"]
   }
 ]
