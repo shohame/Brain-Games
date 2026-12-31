@@ -320,6 +320,39 @@ export async function validateRepository(rootDir = ROOT_DIR) {
     errors.push(`Failed reading docs/PROJECT_STATUS.md: ${err.message}`);
   }
 
+  // 4b. Verify index.html static catalog snapshot includes every complete game in games.json
+  try {
+    const indexHtml = await fs.readFile(path.join(rootDir, 'index.html'), 'utf8');
+    const startMarker = '<!-- GAMES_CATALOG_START -->';
+    const endMarker = '<!-- GAMES_CATALOG_END -->';
+    const sIdx = indexHtml.indexOf(startMarker);
+    const eIdx = indexHtml.indexOf(endMarker);
+    if (sIdx === -1 || eIdx === -1 || eIdx < sIdx) {
+      errors.push('index.html is missing GAMES_CATALOG_START / GAMES_CATALOG_END markers.');
+    } else {
+      const catalogSlice = indexHtml.slice(sIdx, eIdx);
+      for (const rec of registry) {
+        const expectedHref = `href="./${rec.path}"`;
+        if (!catalogSlice.includes(expectedHref)) {
+          errors.push(
+            `index.html static catalog is missing link ${expectedHref} for game ${rec.id} (${rec.slug}). Run "npm run sync-index".`,
+          );
+        }
+      }
+      // Ensure no stale/incomplete game links remain in index.html static snapshot
+      const hrefMatches = [...catalogSlice.matchAll(/href="\.\/(games\/[^"]+)"/g)].map((m) => m[1]);
+      for (const foundPath of hrefMatches) {
+        if (!registryPaths.has(foundPath)) {
+          errors.push(
+            `index.html static catalog contains link to "${foundPath}" which is not a complete game in games.json. Run "npm run sync-index".`,
+          );
+        }
+      }
+    }
+  } catch (err) {
+    errors.push(`Failed reading index.html: ${err.message}`);
+  }
+
   // 5. Check static assets have no external CDNs/fonts or root-absolute paths
   const filesToScan = [];
   if (await fileExists(path.join(rootDir, 'index.html'))) {

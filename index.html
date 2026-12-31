@@ -60,13 +60,42 @@
         id="games-grid"
         class="games-grid"
         aria-label="Games catalog"
-        hidden
-      ></section>
+      >
+        <!-- GAMES_CATALOG_START -->
+        <article class="game-card" data-game-id="001">
+          <div class="game-card__body">
+            <div class="game-card__badges">
+              <span class="badge">Board strategy</span>
+              <span class="badge">#001</span>
+            </div>
+            <h2 class="game-card__title">Tic Tac Toe · איקס עיגול</h2>
+            <p class="game-card__desc">Alternate X and O on a 3x3 board to form three in a row.</p>
+            <div class="game-card__footer">
+              <a class="btn btn--primary" href="./games/001-tic-tac-toe/index.html">Play</a>
+            </div>
+          </div>
+        </article>
+        <article class="game-card" data-game-id="002">
+          <div class="game-card__body">
+            <div class="game-card__badges">
+              <span class="badge">Board strategy</span>
+              <span class="badge">#002</span>
+            </div>
+            <h2 class="game-card__title">Four in a Row · ארבע בשורה</h2>
+            <p class="game-card__desc">Drop discs into a 7x6 grid under gravity; first to align four wins.</p>
+            <div class="game-card__footer">
+              <a class="btn btn--primary" href="./games/002-connect-four/index.html">Play</a>
+            </div>
+          </div>
+        </article>
+        <!-- GAMES_CATALOG_END -->
+      </section>
 
       <section
         id="catalog-empty"
         class="empty-state"
         aria-live="polite"
+        hidden
       ></section>
     </main>
 

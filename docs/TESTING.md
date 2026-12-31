@@ -5,7 +5,8 @@ Use Node's standard test runner or a documented lightweight dev-only equivalent,
 - `npm ci` (reproducible install after bootstrap)
 - `npx playwright install chromium` (dev browser setup; CI install OS dependencies if needed)
 - `npm run serve` (static HTTP server with documented local URL and configurable host/port; avoid file://)
-- `npm run validate` (registry/catalog/status, schema, safe relative paths, existing files, duplicate IDs/slugs and required localization/spec/tests)
+- `npm run sync-index` (syncs the static progressive-enhancement game cards in `index.html` from `games.json`)
+- `npm run validate` (registry/catalog/status, `index.html` catalog sync, schema, safe relative paths, existing files, duplicate IDs/slugs and required localization/spec/tests)
 - `npm test` (pure game rules and shared utilities)
 - `npm run test:e2e` (browser suite; start server automatically or document exact setup)
 

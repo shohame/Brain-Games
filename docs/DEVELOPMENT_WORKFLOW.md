@@ -23,7 +23,7 @@ A game may be called complete only if all these are true:
 - Full rules/variants documented, actual game playable, meaningful modes, responsive bilingual UI and accessibility.
 - Rule, integration, validator and browser checks passed.
 - Fallback artwork works; prompt file contains standalone requests when improved art is useful (else documented N/A).
-- Correct complete registry record present.
+- Correct complete registry record present in `games.json` and synced into `index.html` via `npm run sync-index` (verified by `npm run validate`).
 - Catalog and status counts agree; current cleared and next ID computed.
 - SPEC records exact test commands/results and limitations; append one development log record with date, ID and outcome. No future push result or own commit hash in this same commit.
 - Final validators and regression tests run against the actual staged code/doc snapshot; if a gate fails, revert the candidate completion labels/registry entry to in_progress or blocked, preserve the work, and fix before committing.

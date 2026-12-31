@@ -31,7 +31,7 @@ Copy into games/NNN-slug/SPEC.md. Replace placeholders before completion; write 
 - Generate/solve seeded puzzles and test invalid states/moves as relevant.
 - Browser scenarios: meaningful interaction, outcome, restart, language, mobile, keyboard, art/storage fallback.
 - Exact commands actually run, date, status/results, known limitations.
-- Registry entry, catalog and status consistency check.
+- Registry entry (`games.json`), synced `index.html` catalog snapshot (`npm run sync-index`), catalog and status consistency check.
 
 ## Evidence and handoff
 - Actual completed work and any required remaining action.

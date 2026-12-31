@@ -9,6 +9,7 @@
   },
   "scripts": {
     "serve": "node scripts/serve.mjs",
+    "sync-index": "node scripts/sync-index.mjs",
     "validate": "node scripts/validate.mjs",
     "test": "node scripts/run-unit-tests.mjs",
     "test:e2e": "playwright test"
