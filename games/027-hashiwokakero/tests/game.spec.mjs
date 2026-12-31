@@ -37,11 +37,11 @@ test.describe('Game 027: Hashiwokakero', () => {
     await page.goto('./games/027-hashiwokakero/index.html');
     await page.locator('#difficulty-select').selectOption('easy');
 
-    // Click first corridor to cycle 0 -> 1 -> 2 bridges
+    // Click first corridor to cycle 0 -> 1 -> 2 bridges (dispatch directly on SVG line so crossing corridors cannot intercept midpoint)
     const firstCorridor = page.locator('.hw-corridor-hit[data-edge="0"]');
-    await firstCorridor.click({ force: true });
+    await firstCorridor.dispatchEvent('click');
     await expect(page.locator('.hw-corridor-hit[data-edge="0"]')).toHaveAttribute('data-bridges', '1');
-    await page.locator('.hw-corridor-hit[data-edge="0"]').click({ force: true });
+    await page.locator('.hw-corridor-hit[data-edge="0"]').dispatchEvent('click');
     await expect(page.locator('.hw-corridor-hit[data-edge="0"]')).toHaveAttribute('data-bridges', '2');
 
     // Undo returns to 1 bridge

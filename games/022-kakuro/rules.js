@@ -13,7 +13,7 @@ export const TEMPLATES = Object.freeze({
   medium: [
     ['######', '#..###', '#....#', '##...#', '###..#', '######'],
     ['######', '###..#', '#....#', '#...##', '#..###', '######'],
-    ['######', '#...##', '#....#', '##...#', '##...#', '######'],
+    ['######', '#..###', '#...##', '##...#', '###..#', '######'],
   ],
   hard: [
     ['#######', '#...###', '#....##', '#..#..#', '##....#', '###...#', '#######'],
@@ -302,13 +302,15 @@ function buildPuzzleFromSolution(diff, layout, baseRuns, solution) {
 export function generatePuzzle(difficulty = 'medium', rng = createRng(1)) {
   const diff = VALID_DIFFICULTIES.includes(difficulty) ? difficulty : 'medium';
   const templates = TEMPLATES[diff];
-  const layout = rng.pick(templates);
-  const rows = layout.length;
-  const cols = layout[0].length;
-  const baseRuns = extractRuns(layout);
-  const { acrossRun, downRun } = buildCellRunMap(rows, cols, baseRuns);
+  const startIdx = rng.int(0, templates.length - 1);
 
   for (let restart = 0; restart < 120; restart += 1) {
+    const layout = templates[(startIdx + Math.floor(restart / 40)) % templates.length];
+    const rows = layout.length;
+    const cols = layout[0].length;
+    const baseRuns = extractRuns(layout);
+    const { acrossRun, downRun } = buildCellRunMap(rows, cols, baseRuns);
+
     const solution = fillRandomSolution(layout, baseRuns, rng);
     if (!solution) continue;
 
