@@ -151,5 +151,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["local-two-player", "computer"]
+  },
+  {
+    "id": "010",
+    "slug": "three-mens-morris",
+    "title": {
+      "en": "Three Men's Morris",
+      "he": "שלושה אבנים (טחנה קטנה)"
+    },
+    "description": {
+      "en": "Place three stones each, then slide along board lines to form three in a row.",
+      "he": "הניחו שלוש אבנים לכל שחקן ולאחר מכן החליקו לאורך הקווים כדי ליצור שורה של שלוש."
+    },
+    "category": "Board strategy",
+    "path": "games/010-three-mens-morris/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["local-two-player", "computer"]
   }
 ]
