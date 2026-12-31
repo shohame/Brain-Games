@@ -389,5 +389,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["solo"]
+  },
+  {
+    "id": "024",
+    "slug": "futoshiki",
+    "title": {
+      "en": "Futoshiki",
+      "he": "פוטושיקי (אי-שוויון)"
+    },
+    "description": {
+      "en": "Fill an NxN Latin square with digits 1–N while satisfying every horizontal and vertical less-than / greater-than inequality sign.",
+      "he": "מלאו ריבוע לטיני בגודל NxN בספרות 1–N תוך שמירה על כל סימני הגדול-מ וקטן-מ האופקיים והאנכיים."
+    },
+    "category": "Logic grids",
+    "path": "games/024-futoshiki/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["solo"]
   }
 ]
