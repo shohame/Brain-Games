@@ -338,5 +338,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["local-two-player", "computer"]
+  },
+  {
+    "id": "021",
+    "slug": "sudoku",
+    "title": {
+      "en": "Sudoku",
+      "he": "סודוקו"
+    },
+    "description": {
+      "en": "Fill every row, column, and 3x3 box with digits 1–9 without repeats in uniquely solvable generated puzzles.",
+      "he": "מלאו כל שורה, עמודה וריבוע 3x3 בספרות 1–9 ללא חזרות בחידות בעלות פתרון יחיד."
+    },
+    "category": "Logic grids",
+    "path": "games/021-sudoku/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["solo"]
   }
 ]
