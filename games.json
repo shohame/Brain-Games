@@ -525,5 +525,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["solo"]
+  },
+  {
+    "id": "032",
+    "slug": "skyscrapers",
+    "title": {
+      "en": "Skyscrapers",
+      "he": "גורדי שחקים"
+    },
+    "description": {
+      "en": "Fill the city grid with building heights 1–N so every row and column has distinct heights and matches the number of visible skyscrapers from each street edge.",
+      "he": "מלאו את רשת העיר בגבהי בניינים 1 עד N כך שבכל שורה ועמודה יופיע כל גובה פעם אחת, בהתאם למספר גורדי השחקים הנראים מכל קצה רחוב."
+    },
+    "category": "Logic grids",
+    "path": "games/032-skyscrapers/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["solo"]
   }
 ]
