@@ -406,5 +406,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["solo"]
+  },
+  {
+    "id": "025",
+    "slug": "nonogram",
+    "title": {
+      "en": "Nonogram",
+      "he": "נונוגרם (שחור ופתור)"
+    },
+    "description": {
+      "en": "Shade grid cells to match the contiguous run-length clues on every row and column and reveal the hidden pattern.",
+      "he": "צבעו משבצות בלוח בהתאם לרמזי הרצפים של כל שורה ועמודה וגלו את התבנית הנסתרת."
+    },
+    "category": "Logic grids",
+    "path": "games/025-nonogram/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["solo"]
   }
 ]
