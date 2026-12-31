@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fanorona — Brain Games Arcade</title>
+    <link rel="icon" type="image/svg+xml" href="../../shared/icons/favicon.svg" />
+    <link rel="stylesheet" href="../../shared/css/tokens.css" />
+    <link rel="stylesheet" href="../../shared/css/base.css" />
+    <link rel="stylesheet" href="../../shared/css/components.css" />
+    <link rel="stylesheet" href="./game.css" />
+  </head>
+  <body>
+    <a class="skip-link" id="skip-link" href="#main-content">Skip to main content</a>
+    <header id="site-header"></header>
+
+    <main id="main-content" class="container game-shell">
+      <div class="game-shell__header">
+        <div>
+          <h1 class="game-shell__title" id="game-title">Fanorona</h1>
+          <p class="game-shell__subtitle" id="game-subtitle"></p>
+        </div>
+        <div class="game-shell__actions">
+          <button type="button" id="restart-btn" class="btn btn--primary">Restart</button>
+          <button type="button" id="reset-score-btn" class="btn">Reset scores</button>
+        </div>
+      </div>
+
+      <details class="game-panel game-rules">
+        <summary id="rules-summary">How to play</summary>
+        <p class="game-rules__body" id="rules-body"></p>
+      </details>
+
+      <section class="game-panel">
+        <div class="game-toolbar">
+          <div class="field-group">
+            <label for="mode-select" id="mode-label">Mode</label>
+            <select id="mode-select" class="select-control"></select>
+          </div>
+          <div class="field-group" id="difficulty-group">
+            <label for="difficulty-select" id="difficulty-label">Difficulty</label>
+            <select id="difficulty-select" class="select-control"></select>
+          </div>
+          <div class="field-group">
+            <label for="variant-select" id="variant-label">Board</label>
+            <select id="variant-select" class="select-control"></select>
+          </div>
+        </div>
+
+        <div
+          id="game-status"
+          class="game-status"
+          role="status"
+          aria-live="polite"
+        ></div>
+
+        <div class="fn-layout">
+          <div class="fn-hud">
+            <div class="fn-pill">
+              <span class="fn-pill__dot fn-pill__dot--W" aria-hidden="true"></span>
+              <span id="stones-w-label">White stones</span>:
+              <span id="stones-w-val">12</span>
+            </div>
+            <div class="fn-pill">
+              <span class="fn-pill__dot fn-pill__dot--B" aria-hidden="true"></span>
+              <span id="stones-b-label">Black stones</span>:
+              <span id="stones-b-val">12</span>
+            </div>
+            <button type="button" id="end-turn-btn" class="btn btn--primary" hidden>End Turn</button>
+          </div>
+
+          <div id="fn-choice-bar" class="fn-choice-bar" hidden>
+            <span id="fn-choice-label" class="fn-choice-bar__label">Choose capture direction:</span>
+            <button type="button" id="fn-approach-btn" class="btn btn--primary">Approach</button>
+            <button type="button" id="fn-withdrawal-btn" class="btn btn--primary">Withdrawal</button>
+            <button type="button" id="fn-cancel-choice-btn" class="btn">Cancel</button>
+          </div>
+
+          <div id="fn-board-wrap" class="fn-board-wrap fn-board-wrap--dimy ltr-board" role="group" aria-label="Fanorona intersection board">
+            <div class="fn-stage">
+              <svg id="fn-svg" class="fn-svg" aria-hidden="true"></svg>
+              <div id="fn-nodes-layer" class="fn-nodes-layer"></div>
+            </div>
+          </div>
+
+          <div class="fn-scoreboard" aria-label="Scoreboard">
+            <div class="fn-score-card">
+              <span class="fn-score-card__label" id="score-w-label">White Wins</span>
+              <span class="fn-score-card__value" id="score-w-val">0</span>
+            </div>
+            <div class="fn-score-card">
+              <span class="fn-score-card__label" id="score-draw-label">Draws</span>
+              <span class="fn-score-card__value" id="score-draw-val">0</span>
+            </div>
+            <div class="fn-score-card">
+              <span class="fn-score-card__label" id="score-b-label">Black Wins</span>
+              <span class="fn-score-card__value" id="score-b-val">0</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script type="module">
+      import { initFanorona } from './game.js';
+      initFanorona();
+    </script>
+  </body>
+</html>

@@ -4,25 +4,25 @@
 - Phase: development
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 15
+- Completed games: 16
 - In-progress games: 0
 - Blocked games: 0
-- Pending games: 105
+- Pending games: 104
 - Current game: none
-- Next action: implement game 016 (fanorona) rules, AI, bilingual UI, and tests.
-- Next game after bootstrap: 001 (tic-tac-toe) — complete; next pending: 016 (fanorona)
-- Last test run: 2026-12-31 — `npm run validate` (passed, 15/120 complete), `npm test` (92/92 passed), `npm run test:e2e` (62/62 passed at root and 62/62 passed at `/Brain-Games`)
-- Optional artwork backlog: `001-tic-tac-toe` through `015-kalah` (optional; not release blockers)
+- Next action: implement game 017 (alquerque) rules, AI, bilingual UI, and tests.
+- Next game after bootstrap: 001 (tic-tac-toe) — complete; next pending: 017 (alquerque)
+- Last test run: 2026-12-31 — `npm run validate` (passed, 16/120 complete), `npm test` (96/96 passed), `npm run test:e2e` (66/66 passed at root and 66/66 passed at `/Brain-Games`)
+- Optional artwork backlog: `001-tic-tac-toe` through `016-fanorona` (optional; not release blockers)
 - Unresolved blockers: none
 - Deployment: `.github/workflows/pages.yml` configured (gated on validation, unit, and E2E tests); repository Pages setting ("GitHub Actions" source) should be verified in GitHub repository settings.
 
 ## Current work
 - ID: none
-- Phase/steps completed: bootstrap and games 001–015 complete
+- Phase/steps completed: bootstrap and games 001–016 complete
 - Files under work: none
-- Remaining steps: select and implement game 016 (fanorona)
-- Test evidence: 2026-12-31 game 015 gates passed (`validate`, `test` 92/92, `test:e2e` 62/62 root & subpath)
-- Resume action: follow AGENTS.md and DEVELOPMENT_WORKFLOW.md starting at game 016 (fanorona)
+- Remaining steps: select and implement game 017 (alquerque)
+- Test evidence: 2026-12-31 game 016 gates passed (`validate`, `test` 96/96, `test:e2e` 66/66 root & subpath)
+- Resume action: follow AGENTS.md and DEVELOPMENT_WORKFLOW.md starting at game 017 (alquerque)
 
 ## State definitions
 Catalog status values: pending, in_progress, blocked, complete. Complete means implementation, documentation and acceptance tests passed in this tree, not necessarily pushed or deployed. At most one in-progress or blocked game at a time. Counts and next ID must match GAME_CATALOG.md, and complete IDs must match games.json once the registry exists. Mark blocked only for a concrete unresolved blocker and include a resolution action. No implicit skips.
