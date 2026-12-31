@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nurikabe — Brain Games Arcade</title>
+    <link rel="icon" type="image/svg+xml" href="../../shared/icons/favicon.svg" />
+    <link rel="stylesheet" href="../../shared/css/tokens.css" />
+    <link rel="stylesheet" href="../../shared/css/base.css" />
+    <link rel="stylesheet" href="../../shared/css/components.css" />
+    <link rel="stylesheet" href="./game.css" />
+  </head>
+  <body>
+    <a class="skip-link" id="skip-link" href="#main-content">Skip to main content</a>
+    <header id="site-header"></header>
+
+    <main id="main-content" class="container game-shell">
+      <div class="game-shell__header">
+        <div>
+          <h1 class="game-shell__title" id="game-title">Nurikabe</h1>
+          <p class="game-shell__subtitle" id="game-subtitle"></p>
+        </div>
+        <div class="game-shell__actions">
+          <button type="button" id="new-puzzle-btn" class="btn btn--primary">New Puzzle</button>
+          <button type="button" id="restart-btn" class="btn">Restart</button>
+        </div>
+      </div>
+
+      <details class="game-panel game-rules">
+        <summary id="rules-summary">How to play</summary>
+        <p class="game-rules__body" id="rules-body"></p>
+      </details>
+
+      <section class="game-panel">
+        <div class="game-toolbar">
+          <div class="field-group">
+            <label for="difficulty-select" id="difficulty-label">Difficulty</label>
+            <select id="difficulty-select" class="select-control"></select>
+          </div>
+          <div class="nk-controls">
+            <button type="button" id="tool-river-btn" class="btn nk-btn--active" aria-pressed="true">River (■)</button>
+            <button type="button" id="tool-land-btn" class="btn" aria-pressed="false">Land (•)</button>
+            <button type="button" id="undo-btn" class="btn">Undo</button>
+            <button type="button" id="hint-btn" class="btn">Hint</button>
+          </div>
+        </div>
+
+        <div
+          id="game-status"
+          class="game-status"
+          role="status"
+          aria-live="polite"
+        ></div>
+
+        <div class="nk-layout">
+          <div class="nk-hud">
+            <span id="rule-islands" class="nk-rule-badge">Islands</span>
+            <span id="rule-pools" class="nk-rule-badge">No 2×2 pools</span>
+            <span id="rule-river" class="nk-rule-badge">River connected</span>
+            <div class="nk-pill">
+              <span id="hints-label">Hints</span>:
+              <span id="hints-val">0</span>
+            </div>
+            <div class="nk-pill">
+              <span id="solved-label">Solved</span>:
+              <span id="solved-val">0</span>
+            </div>
+          </div>
+
+          <div id="nk-board" class="nk-board ltr-board" role="grid" aria-label="Nurikabe grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script type="module">
+      import { initNurikabe } from './game.js';
+      initNurikabe();
+    </script>
+  </body>
+</html>

@@ -457,5 +457,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["solo"]
+  },
+  {
+    "id": "028",
+    "slug": "nurikabe",
+    "title": {
+      "en": "Nurikabe",
+      "he": "נוריקאבה (Nurikabe)"
+    },
+    "description": {
+      "en": "Shade a single connected river with no 2x2 black pools so every white island contains exactly one clue matching its area.",
+      "he": "צבעו נהר מחובר אחד ללא ריבועי 2x2 שחורים כך שכל אי לבן יכיל רמז אחד בלבד התואם לשטחו."
+    },
+    "category": "Logic grids",
+    "path": "games/028-nurikabe/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["solo"]
   }
 ]
