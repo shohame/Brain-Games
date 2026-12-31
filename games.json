@@ -270,5 +270,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["local-two-player", "computer"]
+  },
+  {
+    "id": "017",
+    "slug": "alquerque",
+    "title": {
+      "en": "Alquerque",
+      "he": "אלקרקי (Alquerque)"
+    },
+    "description": {
+      "en": "Move stones along connected lines on a 5x5 point grid and jump over opposing stones in mandatory multi-jump chains.",
+      "he": "הזיזו אבנים לאורך קווי רשת 5x5 ודלגו מעל אבני היריב בשרשראות אכילה מחייבות."
+    },
+    "category": "Board strategy",
+    "path": "games/017-alquerque/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["local-two-player", "computer"]
   }
 ]
