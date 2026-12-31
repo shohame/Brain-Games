@@ -134,5 +134,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["local-two-player", "computer"]
+  },
+  {
+    "id": "009",
+    "slug": "nine-mens-morris",
+    "title": {
+      "en": "Nine Men's Morris",
+      "he": "טחנה (תשעה אבנים)"
+    },
+    "description": {
+      "en": "Place and move nine stones to form mills of three, remove opposing stones, and reduce or immobilize your opponent.",
+      "he": "הניחו והזיזו תשע אבנים ליצירת טחנות של שלוש, הסירו אבני יריב והכניעו אותו בצמצום או בחסימה."
+    },
+    "category": "Board strategy",
+    "path": "games/009-nine-mens-morris/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["local-two-player", "computer"]
   }
 ]
