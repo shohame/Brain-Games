@@ -4,25 +4,25 @@
 - Phase: development
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 1
+- Completed games: 2
 - In-progress games: 0
 - Blocked games: 0
-- Pending games: 119
+- Pending games: 118
 - Current game: none
-- Next action: implement game 002 (connect-four).
-- Next game after bootstrap: 001 (tic-tac-toe) — complete; next pending: 002 (connect-four)
-- Last test run: 2026-12-31 — `npm run validate` (passed, 1/120 complete), `npm test` (20/20 passed), `npm run test:e2e` (8/8 passed at root and 8/8 passed at `/Brain-Games`)
-- Optional artwork backlog: `001-tic-tac-toe` (`card.webp`, optional; not a release blocker)
+- Next action: implement game 003 (tower-of-hanoi).
+- Next game after bootstrap: 001 (tic-tac-toe) — complete; next pending: 003 (tower-of-hanoi)
+- Last test run: 2026-12-31 — `npm run validate` (passed, 2/120 complete), `npm test` (25/25 passed), `npm run test:e2e` (12/12 passed at root and 12/12 passed at `/Brain-Games`)
+- Optional artwork backlog: `001-tic-tac-toe` (`card.webp`), `002-connect-four` (`card.webp`) — optional; not release blockers
 - Unresolved blockers: none
 - Deployment: `.github/workflows/pages.yml` configured (gated on validation, unit, and E2E tests); repository Pages setting ("GitHub Actions" source) should be verified in GitHub repository settings.
 
 ## Current work
 - ID: none
-- Phase/steps completed: bootstrap and game 001 (tic-tac-toe) complete
+- Phase/steps completed: bootstrap, game 001 (tic-tac-toe), and game 002 (connect-four) complete
 - Files under work: none
-- Remaining steps: select and implement game 002 (connect-four)
-- Test evidence: 2026-12-31 game 001 gates passed (`validate`, `test` 20/20, `test:e2e` 8/8 root & subpath)
-- Resume action: follow AGENTS.md and DEVELOPMENT_WORKFLOW.md starting at game 002 (connect-four)
+- Remaining steps: select and implement game 003 (tower-of-hanoi)
+- Test evidence: 2026-12-31 game 002 gates passed (`validate`, `test` 25/25, `test:e2e` 12/12 root & subpath)
+- Resume action: follow AGENTS.md and DEVELOPMENT_WORKFLOW.md starting at game 003 (tower-of-hanoi)
 
 ## State definitions
 Catalog status values: pending, in_progress, blocked, complete. Complete means implementation, documentation and acceptance tests passed in this tree, not necessarily pushed or deployed. At most one in-progress or blocked game at a time. Counts and next ID must match GAME_CATALOG.md, and complete IDs must match games.json once the registry exists. Mark blocked only for a concrete unresolved blocker and include a resolution action. No implicit skips.
