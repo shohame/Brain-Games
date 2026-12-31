@@ -83,5 +83,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["local-two-player", "computer"]
+  },
+  {
+    "id": "006",
+    "slug": "chess",
+    "title": {
+      "en": "Chess",
+      "he": "שחמט"
+    },
+    "description": {
+      "en": "Standard chess with full legal move validation, castling, en passant, promotion, checkmate, and draw rules.",
+      "he": "שחמט קלאסי עם אימות מהלכים מלא, הצרחה, הכאה דרך הילוכו, הכתרה, מט ותיקו."
+    },
+    "category": "Board strategy",
+    "path": "games/006-chess/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["local-two-player", "computer"]
   }
 ]

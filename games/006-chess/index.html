@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chess — Brain Games Arcade</title>
+    <link rel="icon" type="image/svg+xml" href="../../shared/icons/favicon.svg" />
+    <link rel="stylesheet" href="../../shared/css/tokens.css" />
+    <link rel="stylesheet" href="../../shared/css/base.css" />
+    <link rel="stylesheet" href="../../shared/css/components.css" />
+    <link rel="stylesheet" href="./game.css" />
+  </head>
+  <body>
+    <a class="skip-link" id="skip-link" href="#main-content">Skip to main content</a>
+    <header id="site-header"></header>
+
+    <main id="main-content" class="container game-shell">
+      <div class="game-shell__header">
+        <div>
+          <h1 class="game-shell__title" id="game-title">Chess</h1>
+          <p class="game-shell__subtitle" id="game-subtitle"></p>
+        </div>
+        <div class="game-shell__actions">
+          <button type="button" id="restart-btn" class="btn btn--primary">Restart</button>
+          <button type="button" id="reset-score-btn" class="btn">Reset scores</button>
+        </div>
+      </div>
+
+      <details class="game-panel game-rules">
+        <summary id="rules-summary">How to play</summary>
+        <p class="game-rules__body" id="rules-body"></p>
+      </details>
+
+      <section class="game-panel">
+        <div class="game-toolbar">
+          <div class="field-group">
+            <label for="mode-select" id="mode-label">Mode</label>
+            <select id="mode-select" class="select-control"></select>
+          </div>
+          <div class="field-group" id="difficulty-group">
+            <label for="difficulty-select" id="difficulty-label">Difficulty</label>
+            <select id="difficulty-select" class="select-control"></select>
+          </div>
+        </div>
+
+        <div
+          id="game-status"
+          class="game-status"
+          role="status"
+          aria-live="polite"
+        ></div>
+
+        <div class="chess-layout">
+          <div class="chess-board-column">
+            <div
+              id="chess-promo-panel"
+              class="chess-promo-panel"
+              role="region"
+              aria-labelledby="chess-promo-title"
+              hidden
+            >
+              <p id="chess-promo-title" class="chess-promo-panel__title">Choose promotion piece</p>
+              <div id="chess-promo-choices" class="chess-promo-panel__choices"></div>
+            </div>
+
+            <div
+              id="chess-board"
+              class="chess-board ltr-board"
+              role="group"
+              aria-label="Chess 8 by 8 board"
+            ></div>
+          </div>
+
+          <aside class="chess-side">
+            <div class="chess-scoreboard" aria-label="Scoreboard">
+              <div class="chess-score-card">
+                <span class="chess-score-card__label" id="score-w-label">White Wins</span>
+                <span class="chess-score-card__value" id="score-w-val">0</span>
+              </div>
+              <div class="chess-score-card">
+                <span class="chess-score-card__label" id="score-draw-label">Draws</span>
+                <span class="chess-score-card__value" id="score-draw-val">0</span>
+              </div>
+              <div class="chess-score-card">
+                <span class="chess-score-card__label" id="score-b-label">Black Wins</span>
+                <span class="chess-score-card__value" id="score-b-val">0</span>
+              </div>
+            </div>
+
+            <section class="chess-moves" aria-labelledby="moves-title">
+              <h2 class="chess-moves__title" id="moves-title">Move history</h2>
+              <ol class="chess-moves__list" id="moves-list"></ol>
+            </section>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script type="module">
+      import { initChess } from './game.js';
+      initChess();
+    </script>
+  </body>
+</html>
