@@ -372,5 +372,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["solo"]
+  },
+  {
+    "id": "023",
+    "slug": "arithmetic-grid",
+    "title": {
+      "en": "Arithmetic Cage Grid",
+      "he": "רשת כלובי חשבון"
+    },
+    "description": {
+      "en": "Fill an NxN Latin square with digits 1–N so every bold-outlined cage satisfies its target arithmetic operation (+, −, ×, ÷).",
+      "he": "מלאו ריבוע לטיני בגודל NxN בספרות 1–N כך שכל כלוב מודגש מקיים את פעולת החשבון המבוקשת (+, −, ×, ÷)."
+    },
+    "category": "Logic grids",
+    "path": "games/023-arithmetic-grid/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["solo"]
   }
 ]

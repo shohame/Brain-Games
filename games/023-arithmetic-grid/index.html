@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Arithmetic Cage Grid — Brain Games Arcade</title>
+    <link rel="icon" type="image/svg+xml" href="../../shared/icons/favicon.svg" />
+    <link rel="stylesheet" href="../../shared/css/tokens.css" />
+    <link rel="stylesheet" href="../../shared/css/base.css" />
+    <link rel="stylesheet" href="../../shared/css/components.css" />
+    <link rel="stylesheet" href="./game.css" />
+  </head>
+  <body>
+    <a class="skip-link" id="skip-link" href="#main-content">Skip to main content</a>
+    <header id="site-header"></header>
+
+    <main id="main-content" class="container game-shell">
+      <div class="game-shell__header">
+        <div>
+          <h1 class="game-shell__title" id="game-title">Arithmetic Cage Grid</h1>
+          <p class="game-shell__subtitle" id="game-subtitle"></p>
+        </div>
+        <div class="game-shell__actions">
+          <button type="button" id="new-puzzle-btn" class="btn btn--primary">New Puzzle</button>
+          <button type="button" id="restart-btn" class="btn">Restart</button>
+        </div>
+      </div>
+
+      <details class="game-panel game-rules">
+        <summary id="rules-summary">How to play</summary>
+        <p class="game-rules__body" id="rules-body"></p>
+      </details>
+
+      <section class="game-panel">
+        <div class="game-toolbar">
+          <div class="field-group">
+            <label for="difficulty-select" id="difficulty-label">Difficulty</label>
+            <select id="difficulty-select" class="select-control"></select>
+          </div>
+          <div class="ag-controls">
+            <button type="button" id="notes-btn" class="btn" aria-pressed="false">Notes: OFF</button>
+            <button type="button" id="undo-btn" class="btn">Undo</button>
+            <button type="button" id="hint-btn" class="btn">Hint</button>
+          </div>
+        </div>
+
+        <div
+          id="game-status"
+          class="game-status"
+          role="status"
+          aria-live="polite"
+        ></div>
+
+        <div class="ag-layout">
+          <div class="ag-hud">
+            <div class="ag-pill">
+              <span id="rem-label">Empty cells</span>:
+              <span id="rem-val">0</span>
+            </div>
+            <div class="ag-pill">
+              <span id="hints-label">Hints</span>:
+              <span id="hints-val">0</span>
+            </div>
+            <div class="ag-pill">
+              <span id="solved-label">Solved</span>:
+              <span id="solved-val">0</span>
+            </div>
+          </div>
+
+          <div id="ag-board" class="ag-board ltr-board" role="grid" aria-label="Arithmetic Cage Grid"></div>
+
+          <div id="ag-numpad" class="ag-numpad ltr-board" role="group" aria-label="Number keypad"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script type="module">
+      import { initArithmeticGrid } from './game.js';
+      initArithmeticGrid();
+    </script>
+  </body>
+</html>
