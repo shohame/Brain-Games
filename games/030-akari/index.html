@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akari (Light Up) — Brain Games 100+</title>
+    <link rel="stylesheet" href="../../shared/css/base.css" />
+    <link rel="stylesheet" href="../../shared/css/components.css" />
+    <link rel="stylesheet" href="./game.css" />
+  </head>
+  <body>
+    <header id="site-header" class="site-header"></header>
+    <main class="container game-page">
+      <div class="game-header">
+        <h1 id="game-title">Akari (Light Up)</h1>
+        <p id="game-subtitle" class="game-subtitle"></p>
+      </div>
+
+      <section class="ak-layout" aria-label="Akari board and controls">
+        <div class="ak-controls">
+          <div class="ak-group">
+            <label id="difficulty-label" for="difficulty-select">Difficulty</label>
+            <select id="difficulty-select" class="ak-select"></select>
+            <button id="new-puzzle-btn" class="btn btn--secondary" type="button">New puzzle</button>
+            <button id="restart-btn" class="btn btn--secondary" type="button">Restart</button>
+          </div>
+          <div class="ak-group">
+            <button id="tool-lamp-btn" class="btn btn--secondary ak-btn--active" type="button" aria-pressed="true">Lamp</button>
+            <button id="tool-cross-btn" class="btn btn--secondary" type="button" aria-pressed="false">No-lamp ×</button>
+            <button id="undo-btn" class="btn btn--secondary" type="button">Undo</button>
+            <button id="hint-btn" class="btn btn--primary" type="button">Hint</button>
+          </div>
+        </div>
+
+        <div id="game-status" class="game-status" role="status" aria-live="polite"></div>
+
+        <div class="ak-stats">
+          <span id="lit-badge" class="ak-pill"></span>
+          <span id="walls-badge" class="ak-pill"></span>
+          <span id="conflict-badge" class="ak-pill"></span>
+          <span class="ak-pill"><span id="hints-label">Hints</span>: <strong id="hints-val">0</strong></span>
+          <span class="ak-pill"><span id="solved-label">Solved</span>: <strong id="solved-val">0</strong></span>
+        </div>
+
+        <div class="ak-board-wrap">
+          <div id="ak-board" class="ak-board ltr-board" role="grid"></div>
+        </div>
+
+        <details class="ak-rules">
+          <summary id="rules-summary">How to play</summary>
+          <p id="rules-body"></p>
+        </details>
+      </section>
+    </main>
+    <footer id="site-footer" class="site-footer"></footer>
+    <script type="module">
+      import { initAkari } from './game.js';
+      initAkari();
+    </script>
+  </body>
+</html>

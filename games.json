@@ -491,5 +491,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["solo"]
+  },
+  {
+    "id": "030",
+    "slug": "akari",
+    "title": {
+      "en": "Akari (Light Up)",
+      "he": "אקארי (הדלקת אורות)"
+    },
+    "description": {
+      "en": "Place glowing lamps on white squares to illuminate the entire grid without two lamps shining on each other, while matching every numbered black wall.",
+      "he": "הציבו מנורות במשבצות הלבנות כדי להאיר את כל הלוח בלי שמנורות יאירו זו על זו, בהתאם למספרים על הקירות השחורים."
+    },
+    "category": "Logic grids",
+    "path": "games/030-akari/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["solo"]
   }
 ]
