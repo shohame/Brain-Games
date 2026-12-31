@@ -321,5 +321,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["local-two-player", "computer"]
+  },
+  {
+    "id": "020",
+    "slug": "konane",
+    "title": {
+      "en": "Konane",
+      "he": "קונאנה (Konane)"
+    },
+    "description": {
+      "en": "Traditional Hawaiian jump strategy: remove two starting stones, then alternate straight orthogonal jumps until the opponent has no moves.",
+      "he": "משחק אסטרטגיה הוואי מסורתי: הסירו שתי אבני פתיחה ולאחר מכן דלגו בקווים ישרים מעל אבני היריב עד שאין ליריב מהלך."
+    },
+    "category": "Board strategy",
+    "path": "games/020-konane/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["local-two-player", "computer"]
   }
 ]
