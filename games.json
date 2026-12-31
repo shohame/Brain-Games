@@ -355,5 +355,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["solo"]
+  },
+  {
+    "id": "022",
+    "slug": "kakuro",
+    "title": {
+      "en": "Kakuro",
+      "he": "קאקורו"
+    },
+    "description": {
+      "en": "Fill intersecting horizontal and vertical runs with distinct digits 1–9 whose sums match the diagonal clue cells.",
+      "he": "מלאו שורות ועמודות מצטלבות בספרות שונות 1–9 שסכומן תואם לרמזים האלכסוניים."
+    },
+    "category": "Logic grids",
+    "path": "games/022-kakuro/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["solo"]
   }
 ]
