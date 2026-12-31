@@ -440,5 +440,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["solo"]
+  },
+  {
+    "id": "027",
+    "slug": "hashiwokakero",
+    "title": {
+      "en": "Hashiwokakero",
+      "he": "גשרים (Hashiwokakero)"
+    },
+    "description": {
+      "en": "Connect numbered islands with single or double orthogonal bridges without crossing so every island matches its count and all islands form one network.",
+      "he": "חברו איים ממוספרים בגשרים יחידים או כפולים ללא הצטלבויות כך שכל אי יתאים למספרו וכל האיים יהיו מחוברים לרשת אחת."
+    },
+    "category": "Logic grids",
+    "path": "games/027-hashiwokakero/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["solo"]
   }
 ]
