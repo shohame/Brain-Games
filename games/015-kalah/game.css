@@ -1,0 +1,222 @@
+.kl-layout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.kl-board {
+  width: 100%;
+  max-width: 760px;
+  display: grid;
+  grid-template-columns: 82px 1fr 82px;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 22px;
+  background: linear-gradient(155deg, #16332e 0%, #1f4740 50%, #132c27 100%);
+  border: 2px solid #2e665c;
+  box-shadow: var(--shadow-md), inset 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+.kl-store {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 6px;
+  border-radius: 40px;
+  background: radial-gradient(circle at 35% 30%, #0d211d, #071411);
+  border: 2px solid rgba(52, 211, 153, 0.35);
+  box-shadow: inset 0 5px 14px rgba(0, 0, 0, 0.6);
+  color: #ecfdf5;
+  text-align: center;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.kl-store--extra {
+  border-color: #fbbf24;
+  box-shadow: inset 0 5px 14px rgba(0, 0, 0, 0.55), 0 0 14px rgba(251, 191, 36, 0.45);
+}
+
+.kl-store__label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #a7f3d0;
+  line-height: 1.2;
+}
+
+.kl-store__val {
+  font-size: 1.85rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.kl-store__dots {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 3px;
+  max-width: 50px;
+  min-height: 14px;
+}
+
+.kl-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.kl-row {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8px;
+}
+
+.kl-pit {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 80px;
+  padding: 6px 4px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 32%, #122c27, #081714);
+  border: 2px solid rgba(52, 211, 153, 0.28);
+  box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.55);
+  color: #ecfdf5;
+  cursor: default;
+  transition: transform 120ms ease, border-color 120ms ease, box-shadow 120ms ease;
+}
+
+.kl-pit--legal {
+  cursor: pointer;
+  border-color: #34d399;
+}
+
+.kl-pit--legal:hover {
+  transform: translateY(-2px);
+  border-color: #fbbf24;
+  box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.45), 0 0 0 2px rgba(251, 191, 36, 0.35);
+}
+
+.kl-pit:focus-visible {
+  outline: 3px solid var(--accent-strong);
+  outline-offset: 2px;
+}
+
+.kl-pit--last {
+  box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.45), 0 0 0 3px #fbbf24;
+}
+
+.kl-pit__count {
+  font-size: 1.3rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.kl-pit__dots {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 3px;
+  max-width: 44px;
+  min-height: 12px;
+}
+
+.kl-gem-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 32% 32%, #fef08a, #10b981);
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.45);
+}
+
+.kl-pit__idx {
+  font-size: 0.65rem;
+  color: rgba(167, 243, 208, 0.78);
+  font-weight: 700;
+}
+
+.kl-scoreboard {
+  width: 100%;
+  max-width: 520px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3);
+}
+
+.kl-score-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+}
+
+.kl-score-card__label {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.kl-score-card__value {
+  font-size: 1.4rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 580px) {
+  .kl-board {
+    grid-template-columns: 50px 1fr 50px;
+    gap: 6px;
+    padding: 10px 6px;
+    border-radius: 16px;
+  }
+
+  .kl-store {
+    border-radius: 20px;
+    padding: 6px 2px;
+  }
+
+  .kl-store__label {
+    font-size: 0.6rem;
+  }
+
+  .kl-store__val {
+    font-size: 1.25rem;
+  }
+
+  .kl-store__dots {
+    display: none;
+  }
+
+  .kl-row {
+    gap: 4px;
+  }
+
+  .kl-pit {
+    min-height: 54px;
+    border-radius: 12px;
+    padding: 3px 1px;
+  }
+
+  .kl-pit__count {
+    font-size: 1rem;
+  }
+
+  .kl-pit__dots {
+    display: none;
+  }
+
+  .kl-pit__idx {
+    font-size: 0.58rem;
+  }
+}

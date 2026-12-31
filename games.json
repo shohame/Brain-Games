@@ -236,5 +236,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["local-two-player", "computer"]
+  },
+  {
+    "id": "015",
+    "slug": "kalah",
+    "title": {
+      "en": "Kalah",
+      "he": "קלאה (מנקלה)"
+    },
+    "description": {
+      "en": "Sow seeds into pits and your own store to earn extra turns and capture opposite pits; most seeds wins.",
+      "he": "זרעו זרעים אל הגומות ואל המחסן שלכם כדי לזכות בתורות נוספים וללכוד גומות נגדיות; המרבה בזרעים מנצח."
+    },
+    "category": "Board strategy",
+    "path": "games/015-kalah/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["local-two-player", "computer"]
   }
 ]
