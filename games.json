@@ -576,5 +576,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["solo"]
+  },
+  {
+    "id": "035",
+    "slug": "masyu",
+    "title": {
+      "en": "Masyu",
+      "he": "מאסיו (Masyu)"
+    },
+    "description": {
+      "en": "Draw a single closed loop through every pearl: go straight through white pearls (turning right before or after) and turn at black pearls with straight legs on both sides.",
+      "he": "שרטטו לולאה סגורה אחת העוברת דרך כל הפנינים: ישר דרך פנינים לבנות (עם פנייה מיד לפני או אחרי) ופנייה של 90° בפנינים שחורות עם המשך ישר משני הצדדים."
+    },
+    "category": "Logic grids",
+    "path": "games/035-masyu/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["solo"]
   }
 ]
