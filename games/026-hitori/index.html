@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hitori — Brain Games Arcade</title>
+    <link rel="icon" type="image/svg+xml" href="../../shared/icons/favicon.svg" />
+    <link rel="stylesheet" href="../../shared/css/tokens.css" />
+    <link rel="stylesheet" href="../../shared/css/base.css" />
+    <link rel="stylesheet" href="../../shared/css/components.css" />
+    <link rel="stylesheet" href="./game.css" />
+  </head>
+  <body>
+    <a class="skip-link" id="skip-link" href="#main-content">Skip to main content</a>
+    <header id="site-header"></header>
+
+    <main id="main-content" class="container game-shell">
+      <div class="game-shell__header">
+        <div>
+          <h1 class="game-shell__title" id="game-title">Hitori</h1>
+          <p class="game-shell__subtitle" id="game-subtitle"></p>
+        </div>
+        <div class="game-shell__actions">
+          <button type="button" id="new-puzzle-btn" class="btn btn--primary">New Puzzle</button>
+          <button type="button" id="restart-btn" class="btn">Restart</button>
+        </div>
+      </div>
+
+      <details class="game-panel game-rules">
+        <summary id="rules-summary">How to play</summary>
+        <p class="game-rules__body" id="rules-body"></p>
+      </details>
+
+      <section class="game-panel">
+        <div class="game-toolbar">
+          <div class="field-group">
+            <label for="difficulty-select" id="difficulty-label">Difficulty</label>
+            <select id="difficulty-select" class="select-control"></select>
+          </div>
+          <div class="ht-controls">
+            <button type="button" id="tool-shade-btn" class="btn ht-btn--active" aria-pressed="true">Shade (■)</button>
+            <button type="button" id="tool-circle-btn" class="btn" aria-pressed="false">Circle (○)</button>
+            <button type="button" id="undo-btn" class="btn">Undo</button>
+            <button type="button" id="hint-btn" class="btn">Hint</button>
+          </div>
+        </div>
+
+        <div
+          id="game-status"
+          class="game-status"
+          role="status"
+          aria-live="polite"
+        ></div>
+
+        <div class="ht-layout">
+          <div class="ht-hud">
+            <span id="rule-dup" class="ht-rule-badge">No repeats</span>
+            <span id="rule-adj" class="ht-rule-badge">No touching blacks</span>
+            <span id="rule-conn" class="ht-rule-badge">Whites connected</span>
+            <div class="ht-pill">
+              <span id="hints-label">Hints</span>:
+              <span id="hints-val">0</span>
+            </div>
+            <div class="ht-pill">
+              <span id="solved-label">Solved</span>:
+              <span id="solved-val">0</span>
+            </div>
+          </div>
+
+          <div id="ht-board" class="ht-board ltr-board" role="grid" aria-label="Hitori grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script type="module">
+      import { initHitori } from './game.js';
+      initHitori();
+    </script>
+  </body>
+</html>

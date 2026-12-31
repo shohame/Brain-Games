@@ -423,5 +423,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["solo"]
+  },
+  {
+    "id": "026",
+    "slug": "hitori",
+    "title": {
+      "en": "Hitori",
+      "he": "היטורי (Hitori)"
+    },
+    "description": {
+      "en": "Shade duplicate numbers so no row or column repeats, no two shaded squares touch orthogonally, and all white squares stay connected.",
+      "he": "השחירו מספרים כפולים כך שלא יהיו חזרות בשורות ובעמודות, שתי משבצות מושחרות לא יגעו זו בזו, וכל הלבנות יישארו מחוברות."
+    },
+    "category": "Logic grids",
+    "path": "games/026-hitori/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["solo"]
   }
 ]
