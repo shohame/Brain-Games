@@ -1,0 +1,155 @@
+.hex-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+  justify-items: center;
+}
+
+.hex-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-4);
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.hex-legend__item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.hex-swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  display: inline-block;
+  border: 2px solid rgba(0, 0, 0, 0.35);
+}
+
+.hex-swatch--r { background: #c81e3a; }
+.hex-swatch--b { background: #1d4ed8; }
+
+.hex-board-shell {
+  width: min(100%, 560px);
+  padding: var(--space-3);
+  border-radius: var(--radius-lg);
+  background: var(--bg-subtle);
+  border: 2px solid var(--border-subtle);
+  box-shadow: var(--shadow-md);
+}
+
+.hex-board {
+  position: relative;
+  width: 100%;
+}
+
+.hex-borders {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.hex-cell {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  padding: 0;
+  border: 0;
+  background: #e2e8f0;
+  clip-path: polygon(50% 2%, 97% 26%, 97% 74%, 50% 98%, 3% 74%, 3% 26%);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+:root[data-theme='dark'] .hex-cell {
+  background: #334155;
+}
+
+:root[data-theme='high-contrast'] .hex-cell {
+  background: #2b2b2b;
+}
+
+.hex-cell:hover:not(:disabled) {
+  background: #cbd5e1;
+}
+
+:root[data-theme='dark'] .hex-cell:hover:not(:disabled) {
+  background: #475569;
+}
+
+.hex-cell:disabled {
+  cursor: default;
+}
+
+.hex-cell--r {
+  background: #c81e3a !important;
+  color: #ffffff;
+}
+
+.hex-cell--b {
+  background: #1d4ed8 !important;
+  color: #ffffff;
+}
+
+:root[data-theme='high-contrast'] .hex-cell--r {
+  background: #ff4444 !important;
+  color: #000000;
+}
+
+:root[data-theme='high-contrast'] .hex-cell--b {
+  background: #00ffff !important;
+  color: #000000;
+}
+
+.hex-cell--win {
+  filter: brightness(1.18);
+  transform: translate(-50%, -50%) scale(1.06);
+  z-index: 3;
+}
+
+.hex-cell--last {
+  z-index: 2;
+}
+
+.hex-motif {
+  width: 52%;
+  height: 52%;
+  display: block;
+  pointer-events: none;
+}
+
+.hex-scoreboard {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+  width: min(100%, 340px);
+}
+
+.hex-score-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-3);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  text-align: center;
+}
+
+.hex-score-card__label {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.hex-score-card__value {
+  font-size: 1.4rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}

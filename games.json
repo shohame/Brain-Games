@@ -168,5 +168,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["local-two-player", "computer"]
+  },
+  {
+    "id": "011",
+    "slug": "hex",
+    "title": {
+      "en": "Hex",
+      "he": "הקס (Hex)"
+    },
+    "description": {
+      "en": "Place stones on a diamond hex grid to connect your two opposite sides before your opponent.",
+      "he": "הניחו אבנים על לוח משושים כדי לחבר את שתי הצלעות הנגדיות שלכם לפני היריב."
+    },
+    "category": "Board strategy",
+    "path": "games/011-hex/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["local-two-player", "computer"]
   }
 ]
