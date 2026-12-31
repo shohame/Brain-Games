@@ -89,3 +89,7 @@ textarea {
 .ltr-board {
   direction: ltr;
 }
+
+[hidden] {
+  display: none !important;
+}
