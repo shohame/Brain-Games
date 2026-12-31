@@ -32,5 +32,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["local-two-player", "computer"]
+  },
+  {
+    "id": "003",
+    "slug": "tower-of-hanoi",
+    "title": {
+      "en": "Tower of Hanoi",
+      "he": "מגדלי האנוי"
+    },
+    "description": {
+      "en": "Move all disks to the target peg one at a time without placing a larger disk on a smaller one.",
+      "he": "העבירו את כל הדיסקיות לעמוד היעד אחת בכל פעם מבלי להניח דיסקית גדולה על קטנה."
+    },
+    "category": "Board strategy",
+    "path": "games/003-tower-of-hanoi/index.html",
+    "status": "complete",
+    "difficulty": [],
+    "modes": ["solo"]
   }
 ]

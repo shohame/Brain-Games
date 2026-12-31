@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tower of Hanoi — Brain Games Arcade</title>
+    <link rel="icon" type="image/svg+xml" href="../../shared/icons/favicon.svg" />
+    <link rel="stylesheet" href="../../shared/css/tokens.css" />
+    <link rel="stylesheet" href="../../shared/css/base.css" />
+    <link rel="stylesheet" href="../../shared/css/components.css" />
+    <link rel="stylesheet" href="./game.css" />
+  </head>
+  <body>
+    <a class="skip-link" id="skip-link" href="#main-content">Skip to main content</a>
+    <header id="site-header"></header>
+
+    <main id="main-content" class="container game-shell">
+      <div class="game-shell__header">
+        <div>
+          <h1 class="game-shell__title" id="game-title">Tower of Hanoi</h1>
+          <p class="game-shell__subtitle" id="game-subtitle"></p>
+        </div>
+        <div class="game-shell__actions">
+          <button type="button" id="undo-btn" class="btn">Undo</button>
+          <button type="button" id="hint-btn" class="btn">Hint</button>
+          <button type="button" id="restart-btn" class="btn btn--primary">Restart</button>
+        </div>
+      </div>
+
+      <details class="game-panel game-rules">
+        <summary id="rules-summary">How to play</summary>
+        <p class="game-rules__body" id="rules-body"></p>
+      </details>
+
+      <section class="game-panel">
+        <div class="game-toolbar">
+          <div class="field-group">
+            <label for="disks-select" id="disks-label">Disks</label>
+            <select id="disks-select" class="select-control"></select>
+          </div>
+        </div>
+
+        <div class="hanoi-stats" aria-label="Puzzle statistics">
+          <div class="hanoi-stat">
+            <span class="hanoi-stat__label" id="moves-label">Moves</span>
+            <span class="hanoi-stat__value" id="moves-val">0</span>
+          </div>
+          <div class="hanoi-stat">
+            <span class="hanoi-stat__label" id="min-label">Optimal</span>
+            <span class="hanoi-stat__value" id="min-val">15</span>
+          </div>
+          <div class="hanoi-stat">
+            <span class="hanoi-stat__label" id="best-label">Best</span>
+            <span class="hanoi-stat__value" id="best-val">—</span>
+          </div>
+        </div>
+
+        <div
+          id="game-status"
+          class="game-status"
+          role="status"
+          aria-live="polite"
+        ></div>
+
+        <div
+          id="hanoi-stage"
+          class="hanoi-stage ltr-board"
+          role="group"
+          aria-label="Tower of Hanoi three-peg board"
+        ></div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script type="module">
+      import { initTowerOfHanoi } from './game.js';
+      initTowerOfHanoi();
+    </script>
+  </body>
+</html>
