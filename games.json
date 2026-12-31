@@ -508,5 +508,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["solo"]
+  },
+  {
+    "id": "031",
+    "slug": "tents-and-trees",
+    "title": {
+      "en": "Tents and Trees",
+      "he": "אוהלים ועצים"
+    },
+    "description": {
+      "en": "Pitch one tent orthogonally beside each tree so no two tents touch—not even diagonally—while matching every row and column count.",
+      "he": "הציבו אוהל אחד בצמוד במאונך או במאוזן לכל עץ כך שאף שני אוהלים לא ייגעו זה בזה (גם לא באלכסון), בהתאם לספירות השורות והעמודות."
+    },
+    "category": "Logic grids",
+    "path": "games/031-tents-and-trees/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["solo"]
   }
 ]
