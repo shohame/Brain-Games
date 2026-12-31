@@ -474,5 +474,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["solo"]
+  },
+  {
+    "id": "029",
+    "slug": "slitherlink",
+    "title": {
+      "en": "Slitherlink",
+      "he": "סלית'רלינק (לולאת מספרים)"
+    },
+    "description": {
+      "en": "Draw a single continuous closed loop along grid edges without branches or crossings so every numbered cell touches that exact number of loop edges.",
+      "he": "שרטטו לולאה סגורה רציפה אחת לאורך צלעות הלוח ללא הסתעפויות כך שכל משבצת ממוספרת תיגע בדיוק במספר הצלעות הרשום בה."
+    },
+    "category": "Logic grids",
+    "path": "games/029-slitherlink/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["solo"]
   }
 ]

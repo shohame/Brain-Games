@@ -1,0 +1,139 @@
+.sl-layout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.sl-hud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+.sl-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  font-size: 0.85rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.sl-pill--ok {
+  background: rgba(16, 185, 129, 0.16);
+  border-color: #10b981;
+  color: #047857;
+}
+
+.sl-pill--bad {
+  background: rgba(239, 68, 68, 0.16);
+  border-color: #ef4444;
+  color: #dc2626;
+}
+
+.sl-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+.sl-btn--active {
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent-strong);
+}
+
+.sl-board-wrap {
+  width: 100%;
+  max-width: 460px;
+  padding: 12px;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 2px solid var(--border);
+  box-shadow: var(--shadow-md);
+}
+
+.sl-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  user-select: none;
+}
+
+.sl-clue {
+  font-size: 28px;
+  font-weight: 800;
+  font-family: system-ui, -apple-system, sans-serif;
+  fill: var(--text);
+  pointer-events: none;
+}
+
+.sl-clue--ok {
+  fill: #059669;
+}
+
+.sl-clue--err {
+  fill: #dc2626;
+}
+
+.sl-edge-guide {
+  stroke: var(--border);
+  stroke-width: 3;
+  stroke-dasharray: 4 6;
+  pointer-events: none;
+}
+
+.sl-edge-line {
+  stroke: #2563eb;
+  stroke-width: 7;
+  stroke-linecap: round;
+  pointer-events: none;
+}
+
+.sl-edge-cross {
+  stroke: var(--text-muted);
+  stroke-width: 3;
+  stroke-linecap: round;
+  pointer-events: none;
+}
+
+.sl-edge-hit {
+  stroke: transparent;
+  stroke-width: 24;
+  stroke-linecap: round;
+  cursor: pointer;
+}
+
+.sl-edge-hit:hover + .sl-edge-guide {
+  stroke: var(--accent);
+  stroke-width: 4.5;
+}
+
+.sl-edge-hit:focus-visible {
+  outline: none;
+  stroke: rgba(37, 99, 235, 0.35);
+}
+
+.sl-dot {
+  fill: var(--text);
+  pointer-events: none;
+}
+
+.sl-dot--branch {
+  fill: #dc2626;
+}
+
+@media (max-width: 480px) {
+  .sl-board-wrap {
+    padding: 6px;
+    border-radius: 12px;
+  }
+}
