@@ -542,5 +542,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["solo"]
+  },
+  {
+    "id": "033",
+    "slug": "binary-puzzle",
+    "title": {
+      "en": "Binary Puzzle",
+      "he": "חידה בינארית (0 ו-1)"
+    },
+    "description": {
+      "en": "Fill every cell with 0 or 1 so rows and columns have equal counts, no three identical digits sit side by side, and every row and column is unique.",
+      "he": "מלאו כל משבצת ב-0 או 1 כך שבכל שורה ועמודה יהיו כמויות שוות, ללא שלישייה רצופה זהה וללא שורות או עמודות זהות."
+    },
+    "category": "Logic grids",
+    "path": "games/033-binary-puzzle/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["solo"]
   }
 ]
