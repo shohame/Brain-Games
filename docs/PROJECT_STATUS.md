@@ -4,25 +4,25 @@
 - Phase: development
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 4
+- Completed games: 5
 - In-progress games: 0
 - Blocked games: 0
-- Pending games: 116
+- Pending games: 115
 - Current game: none
-- Next action: implement game 005 (checkers).
-- Next game after bootstrap: 001 (tic-tac-toe) — complete; next pending: 005 (checkers)
-- Last test run: 2026-12-31 — `npm run validate` (passed, 4/120 complete), `npm test` (36/36 passed), `npm run test:e2e` (18/18 passed at root and 18/18 passed at `/Brain-Games`)
-- Optional artwork backlog: `001-tic-tac-toe`, `002-connect-four`, `003-tower-of-hanoi`, `004-river-crossing` (optional; not release blockers)
+- Next action: implement game 006 (chess).
+- Next game after bootstrap: 001 (tic-tac-toe) — complete; next pending: 006 (chess)
+- Last test run: 2026-12-31 — `npm run validate` (passed, 5/120 complete), `npm test` (42/42 passed), `npm run test:e2e` (22/22 passed at root and 22/22 passed at `/Brain-Games`)
+- Optional artwork backlog: `001-tic-tac-toe`, `002-connect-four`, `003-tower-of-hanoi`, `004-river-crossing`, `005-checkers` (optional; not release blockers)
 - Unresolved blockers: none
 - Deployment: `.github/workflows/pages.yml` configured (gated on validation, unit, and E2E tests); repository Pages setting ("GitHub Actions" source) should be verified in GitHub repository settings.
 
 ## Current work
 - ID: none
-- Phase/steps completed: bootstrap and games 001–004 complete
+- Phase/steps completed: bootstrap and games 001–005 complete
 - Files under work: none
-- Remaining steps: select and implement game 005 (checkers)
-- Test evidence: 2026-12-31 game 004 gates passed (`validate`, `test` 36/36, `test:e2e` 18/18 root & subpath)
-- Resume action: follow AGENTS.md and DEVELOPMENT_WORKFLOW.md starting at game 005 (checkers)
+- Remaining steps: select and implement game 006 (chess)
+- Test evidence: 2026-12-31 game 005 gates passed (`validate`, `test` 42/42, `test:e2e` 22/22 root & subpath)
+- Resume action: follow AGENTS.md and DEVELOPMENT_WORKFLOW.md starting at game 006 (chess)
 
 ## State definitions
 Catalog status values: pending, in_progress, blocked, complete. Complete means implementation, documentation and acceptance tests passed in this tree, not necessarily pushed or deployed. At most one in-progress or blocked game at a time. Counts and next ID must match GAME_CATALOG.md, and complete IDs must match games.json once the registry exists. Mark blocked only for a concrete unresolved blocker and include a resolution action. No implicit skips.
