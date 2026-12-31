@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Maze Race — Brain Games Arcade</title>
+    <link rel="icon" type="image/svg+xml" href="../../shared/icons/favicon.svg" />
+    <link rel="stylesheet" href="../../shared/css/tokens.css" />
+    <link rel="stylesheet" href="../../shared/css/base.css" />
+    <link rel="stylesheet" href="../../shared/css/components.css" />
+    <link rel="stylesheet" href="./game.css" />
+  </head>
+  <body>
+    <a class="skip-link" id="skip-link" href="#main-content">Skip to main content</a>
+    <header id="site-header"></header>
+
+    <main id="main-content" class="container game-shell">
+      <div class="game-shell__header">
+        <div>
+          <h1 class="game-shell__title" id="game-title">Maze Race</h1>
+          <p class="game-shell__subtitle" id="game-subtitle"></p>
+        </div>
+        <div class="game-shell__actions">
+          <button type="button" id="restart-btn" class="btn btn--primary">Restart</button>
+          <button type="button" id="reset-score-btn" class="btn">Reset scores</button>
+        </div>
+      </div>
+
+      <details class="game-panel game-rules">
+        <summary id="rules-summary">How to play</summary>
+        <p class="game-rules__body" id="rules-body"></p>
+      </details>
+
+      <section class="game-panel">
+        <div class="game-toolbar">
+          <div class="field-group">
+            <label for="mode-select" id="mode-label">Mode</label>
+            <select id="mode-select" class="select-control"></select>
+          </div>
+          <div class="field-group" id="difficulty-group">
+            <label for="difficulty-select" id="difficulty-label">Difficulty</label>
+            <select id="difficulty-select" class="select-control"></select>
+          </div>
+        </div>
+
+        <div
+          id="game-status"
+          class="game-status"
+          role="status"
+          aria-live="polite"
+        ></div>
+
+        <div class="mr-layout">
+          <div class="mr-walls-bar" aria-live="polite">
+            <span id="walls-p1">Blue walls: 10</span>
+            <span id="walls-p2">Amber walls: 10</span>
+          </div>
+
+          <div class="mr-tools" role="group" aria-label="Action mode">
+            <button type="button" id="tool-move" class="btn btn--primary" aria-pressed="true">Move Pawn (M)</button>
+            <button type="button" id="tool-h" class="btn" aria-pressed="false">Horizontal Wall — (H)</button>
+            <button type="button" id="tool-v" class="btn" aria-pressed="false">Vertical Wall | (V)</button>
+          </div>
+
+          <div class="mr-board-wrap ltr-board">
+            <div id="mr-grid" class="mr-grid" role="group" aria-label="Maze Race 9 by 9 board"></div>
+            <div id="mr-walls-layer" class="mr-walls-layer" aria-hidden="true"></div>
+            <div id="mr-anchors-layer" class="mr-anchors-layer"></div>
+          </div>
+
+          <div class="mr-scoreboard" aria-label="Scoreboard">
+            <div class="mr-score-card">
+              <span class="mr-score-card__label" id="score-p1-label">Blue Wins</span>
+              <span class="mr-score-card__value" id="score-p1-val">0</span>
+            </div>
+            <div class="mr-score-card">
+              <span class="mr-score-card__label" id="score-p2-label">Amber Wins</span>
+              <span class="mr-score-card__value" id="score-p2-val">0</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script type="module">
+      import { initMazeRace } from './game.js';
+      initMazeRace();
+    </script>
+  </body>
+</html>

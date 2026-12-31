@@ -202,5 +202,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["local-two-player", "computer"]
+  },
+  {
+    "id": "013",
+    "slug": "maze-race",
+    "title": {
+      "en": "Maze Race",
+      "he": "מירוץ מבוך"
+    },
+    "description": {
+      "en": "Race your pawn to the opposite edge while placing walls that always preserve a valid path for both players.",
+      "he": "התחרו עם החייל שלכם אל הקצה הנגדי תוך הצבת קירות המשאירים נתיב פתוח לשני השחקנים."
+    },
+    "category": "Board strategy",
+    "path": "games/013-maze-race/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["local-two-player", "computer"]
   }
 ]
