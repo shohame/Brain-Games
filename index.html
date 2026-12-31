@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Brain Games Arcade</title>
+    <meta
+      name="description"
+      content="Classic thinking games — logic, strategy, memory, math, and spatial puzzles in English and Hebrew."
+    />
+    <link rel="icon" type="image/svg+xml" href="./shared/icons/favicon.svg" />
+    <link rel="stylesheet" href="./shared/css/tokens.css" />
+    <link rel="stylesheet" href="./shared/css/base.css" />
+    <link rel="stylesheet" href="./shared/css/components.css" />
+  </head>
+  <body>
+    <a class="skip-link" id="skip-link" href="#main-content">Skip to main content</a>
+    <header id="site-header"></header>
+
+    <main id="main-content" class="container">
+      <section class="hero" aria-labelledby="hero-title">
+        <h1 class="hero__title" id="hero-title">Brain Games Arcade</h1>
+        <p class="hero__subtitle" id="hero-subtitle">
+          Classic thinking games — logic, strategy, memory, math, and spatial puzzles.
+        </p>
+      </section>
+
+      <section class="catalog-toolbar" aria-label="Catalog filters">
+        <div class="field-group">
+          <label for="search-input" id="search-label">Search games</label>
+          <input
+            type="search"
+            id="search-input"
+            class="input-control"
+            autocomplete="off"
+            placeholder="Search by title or description..."
+          />
+        </div>
+        <div class="field-group">
+          <label for="category-select" id="category-label">Category</label>
+          <select id="category-select" class="select-control"></select>
+        </div>
+        <div>
+          <button
+            type="button"
+            id="favorites-filter"
+            class="btn"
+            aria-pressed="false"
+          >
+            Favorites only
+          </button>
+        </div>
+      </section>
+
+      <div class="catalog-meta">
+        <p id="catalog-count" aria-live="polite" style="margin: 0"></p>
+      </div>
+
+      <section
+        id="games-grid"
+        class="games-grid"
+        aria-label="Games catalog"
+        hidden
+      ></section>
+
+      <section
+        id="catalog-empty"
+        class="empty-state"
+        aria-live="polite"
+      ></section>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script type="module">
+      import { initCatalogPage } from './shared/js/catalog.js';
+      initCatalogPage();
+    </script>
+  </body>
+</html>

@@ -1,30 +1,28 @@
 # Project status
 
-> Initial seed for a fresh project. Do not overwrite this file in a live repository. See MIGRATION.md.
-
 - Specification version: 2.0
-- Phase: specification
-- Bootstrap: pending
+- Phase: development
+- Bootstrap: complete
 - Catalog entries: 120
 - Completed games: 0
 - In-progress games: 0
 - Blocked games: 0
 - Pending games: 120
 - Current game: none
-- Next action: verify intended Git repository, bootstrap the infrastructure, test, commit and push.
+- Next action: implement game 001 (tic-tac-toe).
 - Next game after bootstrap: 001 (tic-tac-toe)
-- Last test run: not run (no game/site implemented)
+- Last test run: 2026-12-31 — `npm run validate` (passed, 0/120 complete), `npm test` (14/14 passed), `npm run test:e2e` (4/4 passed at root and 4/4 passed at `/Brain-Games`)
 - Optional artwork backlog: none yet (not a release blocker)
-- Unresolved blockers: repository setup and permissions not yet verified
-- Deployment: not configured or verified in this specification package.
+- Unresolved blockers: none
+- Deployment: `.github/workflows/pages.yml` configured (gated on validation, unit, and E2E tests); repository Pages setting ("GitHub Actions" source) should be verified in GitHub repository settings.
 
 ## Current work
 - ID: none
-- Phase/steps completed: none
+- Phase/steps completed: bootstrap complete
 - Files under work: none
-- Remaining steps: bootstrap acceptance criteria
-- Test evidence: not run
-- Resume action: follow AGENTS.md and DEVELOPMENT_WORKFLOW.md
+- Remaining steps: select and implement game 001 (tic-tac-toe)
+- Test evidence: 2026-12-31 bootstrap gates passed (`validate`, `test`, `test:e2e` root & subpath)
+- Resume action: follow AGENTS.md and DEVELOPMENT_WORKFLOW.md starting at game 001 (tic-tac-toe)
 
 ## State definitions
 Catalog status values: pending, in_progress, blocked, complete. Complete means implementation, documentation and acceptance tests passed in this tree, not necessarily pushed or deployed. At most one in-progress or blocked game at a time. Counts and next ID must match GAME_CATALOG.md, and complete IDs must match games.json once the registry exists. Mark blocked only for a concrete unresolved blocker and include a resolution action. No implicit skips.

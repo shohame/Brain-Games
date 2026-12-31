@@ -1,0 +1,19 @@
+{
+  "name": "brain-games-arcade",
+  "version": "1.0.0",
+  "description": "Static bilingual (English/Hebrew) classic thinking games arcade.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "serve": "node scripts/serve.mjs",
+    "validate": "node scripts/validate.mjs",
+    "test": "node scripts/run-unit-tests.mjs",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.52.0"
+  }
+}

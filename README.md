@@ -29,6 +29,30 @@ No special initialization prompt is required. If a tool does not discover reposi
 
 ## Running the implemented project
 
-This package contains specifications only, not a playable site. Bootstrap will create the static site, shared modules, local server script, test tooling and Pages configuration. After bootstrap use the documented npm commands, including `npm ci`, `npm run serve`, `npm run validate`, `npm test` and `npm run test:e2e`. The production site needs only static hosting.
+The repository uses static HTML, CSS, and standard ES modules with no build step or backend required. Development tests and validation require Node.js `>= 20` (verified on Node `v22.13.1`, npm `11.0.0`, and `@playwright/test@1.52.0`).
+
+```bash
+# Install pinned dev dependencies
+npm ci
+
+# Install Chromium for browser E2E tests (one-time per machine)
+npx playwright install chromium
+
+# Start local static HTTP server (default: http://127.0.0.1:4173/)
+npm run serve
+# Optional subpath test (e.g. GitHub Pages project URL):
+# node scripts/serve.mjs --host 127.0.0.1 --port 4173 --base-path /Brain-Games
+
+# Validate registry, catalog/status consistency, paths, and static-only rules
+npm run validate
+
+# Run pure logic and shared utility unit tests (Node built-in test runner)
+npm test
+
+# Run Playwright browser E2E tests (automatically launches local server)
+npm run test:e2e
+```
+
+GitHub Actions CI (`.github/workflows/ci.yml`) runs validation, unit tests, and E2E tests at both root and `/Brain-Games` subpath. GitHub Pages deployment (`.github/workflows/pages.yml`) is gated by tests; enable GitHub Pages with source **GitHub Actions** in repository settings to publish.
 
 The project does not depend on Copilot, Antigravity or any other AI tool at runtime. Session length, tool availability, permissions and quota are controlled outside the project; a hard cutoff can interrupt the current game.
