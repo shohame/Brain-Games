@@ -593,5 +593,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["solo"]
+  },
+  {
+    "id": "036",
+    "slug": "shikaku",
+    "title": {
+      "en": "Shikaku",
+      "he": "שיקאקו (חלוקה למלבנים)"
+    },
+    "description": {
+      "en": "Divide the grid into non-overlapping rectangles so every rectangle contains exactly one number matching its cell area.",
+      "he": "חלקו את הלוח למלבנים שאינם חופפים כך שכל מלבן יכיל מספר אחד בלבד השווה לשטחו במשבצות."
+    },
+    "category": "Logic grids",
+    "path": "games/036-shikaku/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["solo"]
   }
 ]
