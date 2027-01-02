@@ -4,25 +4,25 @@
 - Phase: development
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 44
+- Completed games: 45
 - In-progress games: 0
 - Blocked games: 0
-- Pending games: 76
+- Pending games: 75
 - Current game: none
-- Next action: implement game 045 (pentomino-packing)
-- Next game after bootstrap: 001 (tic-tac-toe) — complete; next pending: 045 (pentomino-packing)
-- Last test run: 2027-01-02 — `npm run validate` passed (44/120), `npm test` 201/201 passed, `npm run test:e2e` 154/154 passed (root) and 154/154 passed (`/Brain-Games`)
-- Optional artwork backlog: `001-tic-tac-toe` through `044-tangram` (optional; not release blockers)
+- Next action: implement game 046 (traffic-puzzle)
+- Next game after bootstrap: 001 (tic-tac-toe) — complete; next pending: 046 (traffic-puzzle)
+- Last test run: 2027-01-02 — `npm run validate` passed (45/120), `npm test` 205/205 passed, `npm run test:e2e` 157/157 passed (root) and 157/157 passed (`/Brain-Games`)
+- Optional artwork backlog: `001-tic-tac-toe` through `045-pentomino-packing` (optional; not release blockers)
 - Unresolved blockers: none
 - Deployment: `.github/workflows/pages.yml` configured (gated on validation, unit, and E2E tests); repository Pages setting ("GitHub Actions" source) should be verified in GitHub repository settings.
 
 ## Current work
 - ID: none
-- Phase/steps completed: bootstrap and games 001–044 complete
+- Phase/steps completed: bootstrap and games 001–045 complete
 - Files under work: none
-- Remaining steps: select and implement game 045 (pentomino-packing)
-- Test evidence: `npm run validate` passed (44/120), `npm test` 201/201 passed, `npm run test:e2e` 154/154 passed (root & `/Brain-Games`)
-- Resume action: follow AGENTS.md and DEVELOPMENT_WORKFLOW.md starting at game 045 (pentomino-packing)
+- Remaining steps: select and implement game 046 (traffic-puzzle)
+- Test evidence: `npm run validate` passed (45/120), `npm test` 205/205 passed, `npm run test:e2e` 157/157 passed (root & `/Brain-Games`)
+- Resume action: follow AGENTS.md and DEVELOPMENT_WORKFLOW.md starting at game 046 (traffic-puzzle)
 
 ## State definitions
 Catalog status values: pending, in_progress, blocked, complete. Complete means implementation, documentation and acceptance tests passed in this tree, not necessarily pushed or deployed. At most one in-progress or blocked game at a time. Counts and next ID must match GAME_CATALOG.md, and complete IDs must match games.json once the registry exists. Mark blocked only for a concrete unresolved blocker and include a resolution action. No implicit skips.

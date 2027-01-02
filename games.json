@@ -746,5 +746,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["solo"]
+  },
+  {
+    "id": "045",
+    "slug": "pentomino-packing",
+    "title": {
+      "en": "Pentomino Packing",
+      "he": "אריזת פנטומינו"
+    },
+    "description": {
+      "en": "Rotate and flip five-cell pentomino shapes to tile target boards completely with zero overlap, from 4-piece warmups to full 12-piece classics.",
+      "he": "סובבו והפכו צורות פנטומינו בנות 5 משבצות כדי לרצף את הלוח במלואו ללא חפיפה, מחימום של 4 חלקים ועד אתגרי 12 חלקים מלאים."
+    },
+    "category": "Spatial puzzles",
+    "path": "games/045-pentomino-packing/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["solo"]
   }
 ]
