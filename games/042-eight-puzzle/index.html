@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eight Puzzle — Brain Games 100+</title>
+    <link rel="stylesheet" href="../../shared/css/base.css" />
+    <link rel="stylesheet" href="../../shared/css/components.css" />
+    <link rel="stylesheet" href="./game.css" />
+  </head>
+  <body>
+    <header id="site-header" class="site-header"></header>
+    <main class="container game-page">
+      <div class="game-header">
+        <h1 id="game-title">Eight Puzzle</h1>
+        <p id="game-subtitle" class="game-subtitle"></p>
+      </div>
+
+      <section class="ep-layout" aria-label="Eight Puzzle board and controls">
+        <div class="ep-controls">
+          <div class="ep-group">
+            <label id="difficulty-label" for="difficulty-select">Difficulty</label>
+            <select id="difficulty-select" class="ep-select"></select>
+            <button id="new-puzzle-btn" class="btn btn--secondary" type="button">New challenge</button>
+            <button id="restart-btn" class="btn btn--secondary" type="button">Restart</button>
+          </div>
+          <div class="ep-group">
+            <button id="undo-btn" class="btn btn--secondary" type="button">Undo</button>
+            <button id="hint-btn" class="btn btn--primary" type="button">Optimal hint</button>
+          </div>
+        </div>
+
+        <div id="game-status" class="game-status" role="status" aria-live="polite"></div>
+
+        <div class="ep-stats">
+          <span class="ep-pill"><span id="moves-label">Moves</span>: <strong id="moves-val">0</strong></span>
+          <span class="ep-pill ep-pill--par"><span id="par-label">Optimal par</span>: <strong id="par-val">0</strong></span>
+          <span class="ep-pill"><span id="opt-label">Optimal clears</span>: <strong id="opt-val">0</strong></span>
+          <span class="ep-pill"><span id="hints-label">Hints</span>: <strong id="hints-val">0</strong></span>
+        </div>
+
+        <div class="ep-board-wrap">
+          <div id="ep-board" class="ep-board ltr-board" role="grid"></div>
+        </div>
+
+        <details class="ep-rules">
+          <summary id="rules-summary">How to play</summary>
+          <p id="rules-body"></p>
+        </details>
+      </section>
+    </main>
+    <footer id="site-footer" class="site-footer"></footer>
+    <script type="module">
+      import { initEightPuzzle } from './game.js';
+      initEightPuzzle();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,142 @@
+.ep-layout {
+  display: grid;
+  gap: 1rem;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.ep-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.ep-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ep-select {
+  padding: 0.45rem 0.75rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+
+.ep-stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.ep-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.ep-pill--par {
+  border-color: #d97706;
+  background: rgba(217, 119, 6, 0.14);
+  color: #b45309;
+}
+
+[data-theme='dark'] .ep-pill--par {
+  color: #fbbf24;
+}
+
+.ep-board-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.ep-board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: min(100%, 340px);
+  aspect-ratio: 1 / 1;
+  gap: 10px;
+  padding: 12px;
+  border-radius: 18px;
+  border: 3px solid var(--border);
+  background: var(--surface-alt);
+  user-select: none;
+}
+
+.ep-tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--text);
+  font-family: inherit;
+  font-weight: 800;
+  font-size: clamp(1.8rem, 7vw, 2.5rem);
+  box-shadow: 0 4px 0 var(--border);
+  cursor: default;
+  transition: transform 100ms ease, background-color 120ms ease, border-color 120ms ease;
+}
+
+.ep-tile:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.ep-tile--movable {
+  cursor: pointer;
+  border-color: var(--accent);
+}
+
+.ep-tile--movable:hover {
+  transform: translateY(-2px);
+}
+
+.ep-tile--home {
+  background: rgba(22, 163, 74, 0.14);
+  border-color: rgba(22, 163, 74, 0.65);
+  color: #15803d;
+}
+
+[data-theme='dark'] .ep-tile--home {
+  color: #4ade80;
+}
+
+.ep-blank {
+  border-radius: 14px;
+  background: rgba(148, 163, 184, 0.14);
+  border: 2px dashed var(--border);
+}
+
+.ep-rules {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+  background: var(--surface-alt);
+}
+
+.ep-rules summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ep-rules p {
+  margin: 0.5rem 0 0;
+  color: var(--text-muted);
+  line-height: 1.5;
+}

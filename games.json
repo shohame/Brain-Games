@@ -695,5 +695,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["solo"]
+  },
+  {
+    "id": "042",
+    "slug": "eight-puzzle",
+    "title": {
+      "en": "Eight Puzzle",
+      "he": "חידת ה-8 (אתגר אופטימלי)"
+    },
+    "description": {
+      "en": "Master the classic 3×3 sliding puzzle with exact A* move-optimal par challenges across Easy, Medium, and Hard depths.",
+      "he": "פתרו את חידת ה-3×3 הקלאסית באתגרי מספר מהלכים אופטימלי מדויק (A*) ברמות קל, בינוני וקשה."
+    },
+    "category": "Spatial puzzles",
+    "path": "games/042-eight-puzzle/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["solo"]
   }
 ]
