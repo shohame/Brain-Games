@@ -661,5 +661,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["solo"]
+  },
+  {
+    "id": "040",
+    "slug": "kurodoko",
+    "title": {
+      "en": "Kurodoko",
+      "he": "קורודוקו (שדות ראייה)"
+    },
+    "description": {
+      "en": "Shade non-adjacent black cells while keeping all white cells connected so every numbered clue sees that exact total of white squares including itself.",
+      "he": "הצלילו משבצות שחורות שאינן צמודות תוך שמירה על אזור לבן מחובר אחד כך שכל מספר יראה בדיוק כמות זו של משבצות לבנות כולל עצמו."
+    },
+    "category": "Logic grids",
+    "path": "games/040-kurodoko/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["solo"]
   }
 ]

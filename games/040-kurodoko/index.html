@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kurodoko — Brain Games 100+</title>
+    <link rel="stylesheet" href="../../shared/css/base.css" />
+    <link rel="stylesheet" href="../../shared/css/components.css" />
+    <link rel="stylesheet" href="./game.css" />
+  </head>
+  <body>
+    <header id="site-header" class="site-header"></header>
+    <main class="container game-page">
+      <div class="game-header">
+        <h1 id="game-title">Kurodoko</h1>
+        <p id="game-subtitle" class="game-subtitle"></p>
+      </div>
+
+      <section class="kd-layout" aria-label="Kurodoko board and controls">
+        <div class="kd-controls">
+          <div class="kd-group">
+            <label id="difficulty-label" for="difficulty-select">Difficulty</label>
+            <select id="difficulty-select" class="kd-select"></select>
+            <button id="new-puzzle-btn" class="btn btn--secondary" type="button">New puzzle</button>
+            <button id="restart-btn" class="btn btn--secondary" type="button">Restart</button>
+          </div>
+          <div class="kd-group">
+            <button id="tool-shade-btn" class="btn btn--secondary kd-btn--active" type="button" aria-pressed="true">Shade ■</button>
+            <button id="tool-white-btn" class="btn btn--secondary" type="button" aria-pressed="false">White ·</button>
+            <button id="undo-btn" class="btn btn--secondary" type="button">Undo</button>
+            <button id="hint-btn" class="btn btn--primary" type="button">Hint</button>
+          </div>
+        </div>
+
+        <div id="game-status" class="game-status" role="status" aria-live="polite"></div>
+
+        <div class="kd-stats">
+          <span id="clues-badge" class="kd-pill"></span>
+          <span id="adj-badge" class="kd-pill"></span>
+          <span id="conn-badge" class="kd-pill"></span>
+          <span class="kd-pill"><span id="hints-label">Hints</span>: <strong id="hints-val">0</strong></span>
+          <span class="kd-pill"><span id="solved-label">Solved</span>: <strong id="solved-val">0</strong></span>
+        </div>
+
+        <div class="kd-board-wrap">
+          <div id="kd-board" class="kd-board ltr-board" role="grid"></div>
+        </div>
+
+        <details class="kd-rules">
+          <summary id="rules-summary">How to play</summary>
+          <p id="rules-body"></p>
+        </details>
+      </section>
+    </main>
+    <footer id="site-footer" class="site-footer"></footer>
+    <script type="module">
+      import { initKurodoko } from './game.js';
+      initKurodoko();
+    </script>
+  </body>
+</html>
