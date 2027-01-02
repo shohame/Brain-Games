@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fillomino — Brain Games 100+</title>
+    <link rel="stylesheet" href="../../shared/css/base.css" />
+    <link rel="stylesheet" href="../../shared/css/components.css" />
+    <link rel="stylesheet" href="./game.css" />
+  </head>
+  <body>
+    <header id="site-header" class="site-header"></header>
+    <main class="container game-page">
+      <div class="game-header">
+        <h1 id="game-title">Fillomino</h1>
+        <p id="game-subtitle" class="game-subtitle"></p>
+      </div>
+
+      <section class="fm-layout" aria-label="Fillomino board and controls">
+        <div class="fm-controls">
+          <div class="fm-group">
+            <label id="difficulty-label" for="difficulty-select">Difficulty</label>
+            <select id="difficulty-select" class="fm-select"></select>
+            <button id="new-puzzle-btn" class="btn btn--secondary" type="button">New puzzle</button>
+            <button id="restart-btn" class="btn btn--secondary" type="button">Restart</button>
+          </div>
+          <div class="fm-group">
+            <button id="undo-btn" class="btn btn--secondary" type="button">Undo</button>
+            <button id="hint-btn" class="btn btn--primary" type="button">Hint</button>
+          </div>
+        </div>
+
+        <div id="game-status" class="game-status" role="status" aria-live="polite"></div>
+
+        <div class="fm-stats">
+          <span class="fm-pill"><span id="rem-label">Empty</span>: <strong id="rem-val">0</strong></span>
+          <span id="complete-badge" class="fm-pill"></span>
+          <span id="rules-badge" class="fm-pill"></span>
+          <span class="fm-pill"><span id="hints-label">Hints</span>: <strong id="hints-val">0</strong></span>
+          <span class="fm-pill"><span id="solved-label">Solved</span>: <strong id="solved-val">0</strong></span>
+        </div>
+
+        <div class="fm-board-wrap">
+          <div id="fm-board" class="fm-board ltr-board" role="grid"></div>
+        </div>
+
+        <div id="fm-keypad" class="fm-keypad" role="group"></div>
+
+        <details class="fm-rules">
+          <summary id="rules-summary">How to play</summary>
+          <p id="rules-body"></p>
+        </details>
+      </section>
+    </main>
+    <footer id="site-footer" class="site-footer"></footer>
+    <script type="module">
+      import { initFillomino } from './game.js';
+      initFillomino();
+    </script>
+  </body>
+</html>
