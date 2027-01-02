@@ -712,5 +712,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["solo"]
+  },
+  {
+    "id": "043",
+    "slug": "sokoban",
+    "title": {
+      "en": "Sokoban",
+      "he": "סוקובן (דחיפת ארגזים)"
+    },
+    "description": {
+      "en": "Push wooden crates onto every storage goal across original warehouse puzzles—never pull crates and never push two crates at once.",
+      "he": "דחפו ארגזי עץ אל כל נקודות האחסון בחידות מחסן מקוריות—בלי למשוך ארגזים ובלי לדחוף שני ארגזים יחד."
+    },
+    "category": "Spatial puzzles",
+    "path": "games/043-sokoban/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["solo"]
   }
 ]

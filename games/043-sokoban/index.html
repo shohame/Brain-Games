@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sokoban — Brain Games 100+</title>
+    <link rel="stylesheet" href="../../shared/css/base.css" />
+    <link rel="stylesheet" href="../../shared/css/components.css" />
+    <link rel="stylesheet" href="./game.css" />
+  </head>
+  <body>
+    <header id="site-header" class="site-header"></header>
+    <main class="container game-page">
+      <div class="game-header">
+        <h1 id="game-title">Sokoban</h1>
+        <p id="game-subtitle" class="game-subtitle"></p>
+      </div>
+
+      <section class="skn-layout" aria-label="Sokoban warehouse board and controls">
+        <div class="skn-controls">
+          <div class="skn-group">
+            <label id="difficulty-label" for="difficulty-select">Difficulty</label>
+            <select id="difficulty-select" class="skn-select"></select>
+            <label id="level-label" for="level-select">Level</label>
+            <select id="level-select" class="skn-select"></select>
+            <button id="next-level-btn" class="btn btn--secondary" type="button">Next level</button>
+          </div>
+          <div class="skn-group">
+            <button id="restart-btn" class="btn btn--secondary" type="button">Restart</button>
+            <button id="undo-btn" class="btn btn--secondary" type="button">Undo</button>
+            <button id="hint-btn" class="btn btn--primary" type="button">Hint</button>
+          </div>
+        </div>
+
+        <div id="game-status" class="game-status" role="status" aria-live="polite"></div>
+
+        <div class="skn-stats">
+          <span class="skn-pill"><span id="moves-label">Moves</span>: <strong id="moves-val">0</strong></span>
+          <span class="skn-pill"><span id="pushes-label">Pushes</span>: <strong id="pushes-val">0</strong></span>
+          <span id="goals-badge" class="skn-pill"></span>
+          <span id="cleared-badge" class="skn-pill"></span>
+        </div>
+
+        <div class="skn-board-wrap">
+          <div id="skn-board" class="skn-board ltr-board" role="grid"></div>
+        </div>
+
+        <div id="skn-dpad" class="skn-dpad ltr-board" role="group">
+          <button type="button" class="skn-dpad-btn skn-dpad-up" data-dir="U">↑</button>
+          <button type="button" class="skn-dpad-btn skn-dpad-left" data-dir="L">←</button>
+          <button type="button" class="skn-dpad-btn skn-dpad-down" data-dir="D">↓</button>
+          <button type="button" class="skn-dpad-btn skn-dpad-right" data-dir="R">→</button>
+        </div>
+
+        <details class="skn-rules">
+          <summary id="rules-summary">How to play</summary>
+          <p id="rules-body"></p>
+        </details>
+      </section>
+    </main>
+    <footer id="site-footer" class="site-footer"></footer>
+    <script type="module">
+      import { initSokoban } from './game.js';
+      initSokoban();
+    </script>
+  </body>
+</html>
