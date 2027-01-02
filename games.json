@@ -627,5 +627,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["solo"]
+  },
+  {
+    "id": "038",
+    "slug": "heyawake",
+    "title": {
+      "en": "Heyawake",
+      "he": "הייוואקה (חדרים מוצללים)"
+    },
+    "description": {
+      "en": "Shade cells inside rectangular rooms to match every room clue while keeping black cells non-adjacent, white cells connected, and white straight runs crossing at most one room border.",
+      "he": "הצלילו משבצות בתוך חדרים מלבניים בהתאם למספרים, בלי משבצות שחורות צמודות, כשהלבנות מחוברות ורצף לבן ישר חוצה לכל היותר גבול חדר אחד."
+    },
+    "category": "Logic grids",
+    "path": "games/038-heyawake/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["solo"]
   }
 ]

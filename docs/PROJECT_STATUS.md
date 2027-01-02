@@ -4,25 +4,25 @@
 - Phase: development
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 37
+- Completed games: 38
 - In-progress games: 0
 - Blocked games: 0
-- Pending games: 83
+- Pending games: 82
 - Current game: none
-- Next action: implement game 038 (heyawake)
-- Next game after bootstrap: 001 (tic-tac-toe) — complete; next pending: 038 (heyawake)
-- Last test run: 2027-01-02 — `npm run validate` (passed, 37/120 complete), `npm test` (174/174 passed), `npm run test:e2e` (133/133 passed at root and 133/133 passed at `/Brain-Games`)
-- Optional artwork backlog: `001-tic-tac-toe` through `037-fillomino` (optional; not release blockers)
+- Next action: implement game 039 (yajilin)
+- Next game after bootstrap: 001 (tic-tac-toe) — complete; next pending: 039 (yajilin)
+- Last test run: 2027-01-02 — `npm run validate` (passed, 38/120 complete), `npm test` (178/178 passed), `npm run test:e2e` (136/136 passed at root and 136/136 passed at `/Brain-Games`)
+- Optional artwork backlog: `001-tic-tac-toe` through `038-heyawake` (optional; not release blockers)
 - Unresolved blockers: none
 - Deployment: `.github/workflows/pages.yml` configured (gated on validation, unit, and E2E tests); repository Pages setting ("GitHub Actions" source) should be verified in GitHub repository settings.
 
 ## Current work
 - ID: none
-- Phase/steps completed: bootstrap and games 001–037 complete
+- Phase/steps completed: bootstrap and games 001–038 complete
 - Files under work: none
-- Remaining steps: select and implement game 038 (heyawake)
-- Test evidence: 2027-01-02 game 037 gates passed (`validate`, `test` 174/174, `test:e2e` 133/133 root & subpath)
-- Resume action: follow AGENTS.md and DEVELOPMENT_WORKFLOW.md starting at game 038 (heyawake)
+- Remaining steps: select and implement game 039 (yajilin)
+- Test evidence: 2027-01-02 game 038 gates passed (`validate`, `test` 178/178, `test:e2e` 136/136 root & subpath)
+- Resume action: follow AGENTS.md and DEVELOPMENT_WORKFLOW.md starting at game 039 (yajilin)
 
 ## State definitions
 Catalog status values: pending, in_progress, blocked, complete. Complete means implementation, documentation and acceptance tests passed in this tree, not necessarily pushed or deployed. At most one in-progress or blocked game at a time. Counts and next ID must match GAME_CATALOG.md, and complete IDs must match games.json once the registry exists. Mark blocked only for a concrete unresolved blocker and include a resolution action. No implicit skips.
