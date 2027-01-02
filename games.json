@@ -678,5 +678,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["solo"]
+  },
+  {
+    "id": "041",
+    "slug": "fifteen-puzzle",
+    "title": {
+      "en": "Fifteen Puzzle",
+      "he": "חידת ה-15 (Fifteen Puzzle)"
+    },
+    "description": {
+      "en": "Slide numbered tiles 1–15 across a 4×4 tray using the single empty space until every tile rests in ascending order.",
+      "he": "החליקו אריחים ממוספרים 1–15 על לוח 4×4 בעזרת המשבצת הריקה עד שכל האריחים מסודרים בסדר עולה."
+    },
+    "category": "Spatial puzzles",
+    "path": "games/041-fifteen-puzzle/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["solo"]
   }
 ]
