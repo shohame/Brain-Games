@@ -644,5 +644,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["solo"]
+  },
+  {
+    "id": "039",
+    "slug": "yajilin",
+    "title": {
+      "en": "Yajilin",
+      "he": "יאג'ילין (Yajilin)"
+    },
+    "description": {
+      "en": "Shade non-adjacent black cells to match every arrow clue and draw one continuous closed loop passing through every remaining open square.",
+      "he": "הצלילו משבצות שחורות שאינן צמודות בהתאם לכל רמזי החצים ושרטטו לולאה סגורה אחת העוברת בכל משבצת פנויה שנותרה."
+    },
+    "category": "Logic grids",
+    "path": "games/039-yajilin/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["solo"]
   }
 ]
