@@ -729,5 +729,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["solo"]
+  },
+  {
+    "id": "044",
+    "slug": "tangram",
+    "title": {
+      "en": "Tangram",
+      "he": "טנגרם"
+    },
+    "description": {
+      "en": "Arrange all seven classic geometric tans—rotating in 45° steps and flipping the parallelogram—to fill 12 original silhouettes with zero overlap.",
+      "he": "סדרו את שבעת חלקי הטנגרם הקלאסיים—בסיבובי 45° והיפוך המקבילית—כדי למלא 12 צלליות מקוריות ללא חפיפה."
+    },
+    "category": "Spatial puzzles",
+    "path": "games/044-tangram/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["solo"]
   }
 ]
