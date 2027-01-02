@@ -22,10 +22,12 @@ test.describe('Game 027: Hashiwokakero', () => {
     await card.locator('a.btn--primary').click();
 
     await expect(page.locator('#game-title')).toContainText(/Hashiwokakero|גשרים/);
+    await expect(page.locator('.hw-island').first()).toBeVisible();
     const islandCount = await page.locator('.hw-island').count();
     expect(islandCount).toBeGreaterThanOrEqual(6);
 
     await page.goto('./games/027-hashiwokakero/index.html');
+    await expect(page.locator('.hw-island').first()).toBeVisible();
     expect(await page.locator('.hw-island').count()).toBeGreaterThanOrEqual(6);
 
     expect(consoleErrors).toEqual([]);
